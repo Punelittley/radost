@@ -30,27 +30,27 @@ const offersList: OfferItem[] = [
 export default function SpecialOffers() {
   return (
     <div className="w-full">
-      {/* Список акций без рамок и блоков — в точной стилистике референса */}
-      <div className="mx-auto max-w-3xl space-y-9 sm:space-y-12">
+      {/* Список акций с точным наложением текста на огромные цифры, как на фото */}
+      <div className="mx-auto max-w-2xl space-y-12 sm:space-y-16 md:space-y-20">
         {offersList.map((item) => (
           <div
             key={item.number}
-            className="flex items-center gap-4 sm:gap-8"
+            className="relative flex items-center"
           >
-            {/* Огромная цифра санс-сериф в нежно-сиреневом пастельном цвете */}
+            {/* Огромные полупрозрачные цифры санс-сериф */}
             <span
-              className="font-sans text-[92px] font-bold leading-[0.8] tracking-tighter text-[#e8d7ef] select-none shrink-0 w-28 sm:w-40 sm:text-[130px] md:text-[150px]"
+              className="font-sans text-[125px] font-black leading-none tracking-tighter text-[#eddcf4] select-none shrink-0 pointer-events-none sm:text-[170px] md:text-[195px]"
               aria-hidden="true"
             >
               {item.number}
             </span>
 
-            {/* Текст: жирный заголовок и описание */}
-            <div className="flex flex-col justify-center">
+            {/* Текст, начинающийся поверх правой части цифры */}
+            <div className="relative z-10 -ml-12 sm:-ml-20 md:-ml-24 flex-1">
               <h3 className="font-sans text-xl font-bold tracking-tight text-[#1c1815] sm:text-2xl md:text-3xl">
                 {item.title}
               </h3>
-              <p className="mt-2 font-sans text-base font-normal text-[#362f27] sm:text-lg md:text-xl">
+              <p className="mt-2 font-sans text-base font-normal text-[#3b332b] sm:text-lg md:text-xl leading-snug">
                 {item.description}
               </p>
             </div>
@@ -59,7 +59,7 @@ export default function SpecialOffers() {
       </div>
 
       {/* Кнопка онлайн-записи */}
-      <div className="mt-14 flex flex-wrap items-center justify-center gap-4">
+      <div className="mt-16 flex flex-wrap items-center justify-center gap-4">
         <a
           href="https://lk.amango.ru"
           target="_blank"
