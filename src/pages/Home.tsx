@@ -1,87 +1,9 @@
-import { useEffect, useState } from "react";
 import { Link } from "react-router";
 import heroImage from "../assets/spa-hero.png";
 import logoImage from "../assets/radost-logo.png";
 import CareSections from "../components/CareSections";
 import SiteHeader from "../components/SiteHeader";
-
-type Service = {
-  title: string;
-  subtitle: string;
-  duration: string;
-  price: string;
-  description: string;
-  image: string;
-  slug?: string;
-};
-
-const services: Service[] = [
-  {
-    title: "Классический массаж",
-    subtitle: "Снятие напряжения и глубокий отдых",
-    duration: "30 / 60 / 90 минут",
-    price: "от 750 ₽",
-    description:
-      "Универсальная основа телесной терапии. Снимает мышечные спазмы, улучшает лимфоток и возвращает телу лёгкость.",
-    image: heroImage,
-    slug: "classic-massage",
-  },
-  {
-    title: "Лечебный массаж",
-    subtitle: "Терапия проблемных зон и свобода движений",
-    duration: "60 / 90 минут",
-    price: "от 3 000 ₽",
-    description:
-      "Направленная работа с триггерными точками и зажимами позвоночника. Восстанавливает подвижность и избавляет от боли.",
-    image:
-      "https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=1000&q=85",
-    slug: "healing-massage",
-  },
-  {
-    title: "Массаж лица с уходом",
-    subtitle: "Скульптурный лифтинг и сияние кожи",
-    duration: "60 / 90 минут",
-    price: "от 1 500 ₽",
-    description:
-      "Комплексный ритуал: моделирующий массаж лица, шеи и декольте с профессиональной сывороткой и маской по типу кожи.",
-    image:
-      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=85",
-    slug: "face-care-massage",
-  },
-  {
-    title: "Массаж в 4 руки",
-    subtitle: "Синхронная работа двух мастеров",
-    duration: "60 минут",
-    price: "от 5 000 ₽",
-    description:
-      "Премиальный ритуал перезагрузки нервной системы. Мозг перестаёт контролировать движения, наступает полное расслабление.",
-    image:
-      "https://images.unsplash.com/photo-1600612253971-422e7f7faeb6?auto=format&fit=crop&w=1000&q=85",
-    slug: "four-hands-massage",
-  },
-  {
-    title: "Тренажёр Бубновского",
-    subtitle: "Безопасное восстановление спины и суставов",
-    duration: "60 мин / абонемент",
-    price: "от 1 800 ₽",
-    description:
-      "Кинезитерапия на декомпрессионном тренажере под контролем инструктора. Снятие осевой нагрузки и укрепление мышечного корсета.",
-    image:
-      "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1000&q=85",
-    slug: "bubnovsky-training",
-  },
-  {
-    title: "Маникюр с гель-лаком",
-    subtitle: "Идеальная форма и стойкое покрытие",
-    duration: "90–120 минут",
-    price: "1 500 ₽",
-    description:
-      "Аппаратный/комбинированный маникюр с выравниванием ногтевой пластины и покрытием стойким гель-лаком.",
-    image:
-      "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1000&q=85",
-    slug: "manicure-gel",
-  },
-];
+import ServicesCarousel from "../components/ServicesCarousel";
 
 const benefits = [
   [
@@ -106,16 +28,6 @@ function Arrow() {
 }
 
 export default function Home() {
-  const [selectedService, setSelectedService] = useState<Service | null>(null);
-
-  useEffect(() => {
-    document.body.style.overflow = selectedService ? "hidden" : "";
-    return () => {
-      document.body.style.overflow = "";
-    };
-  }, [selectedService]);
-
-
   return (
     <main>
       <section className="hero" id="home" style={{ backgroundImage: `url(${heroImage})` }}>
@@ -195,36 +107,9 @@ export default function Home() {
             состояние.
           </p>
         </div>
-        <div className="service-grid">
-          {services.map((service) => (
-            <article className="service-card" key={service.title}>
-              <div className="service-photo">
-                <img src={service.image} alt={service.title} />
-              </div>
-              <div className="service-body">
-                <h3>{service.title}</h3>
-                <p>{service.subtitle}</p>
-                <div className="service-meta">
-                  <span>{service.duration}</span>
-                  <strong>{service.price}</strong>
-                </div>
-                <div className="flex gap-2">
-                  <button onClick={() => setSelectedService(service)}>
-                    Быстрый просмотр
-                  </button>
-                  {service.slug && (
-                    <Link
-                      to={`/services/${service.slug}`}
-                      className="ml-auto inline-flex items-center gap-1 text-xs text-[#24211d] underline underline-offset-4"
-                    >
-                      Подробнее
-                    </Link>
-                  )}
-                </div>
-              </div>
-            </article>
-          ))}
-        </div>
+        
+        <ServicesCarousel />
+
         <div style={{ marginTop: "40px", display: "flex", justifyContent: "center" }}>
           <Link
             to="/services"
@@ -344,47 +229,6 @@ export default function Home() {
           <a href="#home">Наверх ↑</a>
         </footer>
       </section>
-
-      {selectedService && (
-        <div
-          className="modal-backdrop"
-          role="presentation"
-          onMouseDown={() => setSelectedService(null)}
-        >
-          <div
-            className="service-modal"
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="modal-title"
-            onMouseDown={(event) => event.stopPropagation()}
-          >
-            <button
-              className="modal-close"
-              onClick={() => setSelectedService(null)}
-              aria-label="Закрыть"
-            >
-              ×
-            </button>
-            <img src={selectedService.image} alt="" />
-            <div>
-              <p className="eyebrow">Подробнее об услуге</p>
-              <h2 id="modal-title">{selectedService.title}</h2>
-              <p>{selectedService.description}</p>
-              <div className="modal-meta">
-                <span>{selectedService.duration}</span>
-                <strong>{selectedService.price}</strong>
-              </div>
-              <a
-                className="button button-dark"
-                href="#contacts"
-                onClick={() => setSelectedService(null)}
-              >
-                Записаться <Arrow light />
-              </a>
-            </div>
-          </div>
-        </div>
-      )}
     </main>
   );
 }
