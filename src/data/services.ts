@@ -1,3 +1,5 @@
+import classicMassageImage from "../assets/hero-master.jpg";
+
 export type PriceTier = {
   duration: string;
   price: string;
@@ -45,7 +47,7 @@ export const servicesData: ServiceItem[] = [
     ],
     primaryPrice: "от 750 ₽",
     primaryDuration: "30 / 60 / 90 мин",
-    image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1000&q=85",
+    image: classicMassageImage,
     details: {
       indication: "Усталость, скованность в спине и шее, малоподвижный образ жизни, стресс.",
       steps: [

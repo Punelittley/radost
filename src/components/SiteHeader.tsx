@@ -85,29 +85,33 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
           ))}
         </nav>
 
-        {/* Правая кнопка записи (десктоп) */}
-        <Link
-          to="/contacts"
-          className="hidden min-h-11 items-center rounded-full border border-white/50 px-5 py-2 text-sm text-white transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:inline-flex"
-        >
-          Записаться
-        </Link>
+        {/* Правый блок: Онлайн-запись и Меню */}
+        <div className="flex items-center gap-2.5 sm:gap-3">
+          <a
+            href="https://lk.amango.ru"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-10 items-center justify-center rounded-full bg-[#f4ece1] px-4 py-2 text-xs font-semibold text-[#29251f] shadow-sm transition-all hover:bg-white hover:scale-[1.02] sm:min-h-11 sm:px-5 sm:text-sm"
+          >
+            Онлайн-запись
+          </a>
 
-        {/* Кнопка бургер-меню (мобильные) */}
-        <button
-          ref={toggle}
-          onClick={() => setOpen(!open)}
-          aria-expanded={open}
-          aria-controls="mobile-navigation"
-          aria-label={open ? "Закрыть меню" : "Открыть меню"}
-          className="inline-flex min-h-11 shrink-0 items-center gap-2.5 rounded-full border border-white/40 bg-white/10 px-4 py-2 text-sm text-white transition-colors hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white lg:hidden"
-        >
-          <span>Меню</span>
-          <span className="relative flex h-4 w-4 flex-col justify-center gap-1" aria-hidden="true">
-            <span className="block h-0.5 w-4 bg-white" />
-            <span className="block h-0.5 w-4 bg-white" />
-          </span>
-        </button>
+          {/* Кнопка бургер-меню (мобильные) */}
+          <button
+            ref={toggle}
+            onClick={() => setOpen(!open)}
+            aria-expanded={open}
+            aria-controls="mobile-navigation"
+            aria-label={open ? "Закрыть меню" : "Открыть меню"}
+            className="inline-flex min-h-10 shrink-0 items-center gap-2 rounded-full border border-white/40 bg-white/10 px-3.5 py-2 text-xs text-white transition-colors hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:min-h-11 sm:px-4 sm:text-sm lg:hidden"
+          >
+            <span>Меню</span>
+            <span className="relative flex h-3.5 w-3.5 flex-col justify-center gap-1" aria-hidden="true">
+              <span className="block h-0.5 w-3.5 bg-white" />
+              <span className="block h-0.5 w-3.5 bg-white" />
+            </span>
+          </button>
+        </div>
       </header>
 
       {/* Мобильное меню */}
@@ -157,13 +161,15 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
 
           {/* Нижняя часть меню */}
           <div className="border-t border-white/15 pt-4">
-            <Link
-              to="/contacts"
+            <a
+              href="https://lk.amango.ru"
+              target="_blank"
+              rel="noopener noreferrer"
               onClick={() => setOpen(false)}
               className="flex min-h-12 w-full items-center justify-center rounded-full bg-[#eee4d2] px-6 text-sm font-semibold text-[#29251f] shadow-lg transition-transform hover:scale-[1.02]"
             >
-              Подобрать время / Записаться
-            </Link>
+              Онлайн-запись
+            </a>
 
             <div className="mt-4 flex flex-col gap-1 text-center text-xs text-white/60">
               <span>Студия массажа «Радость» · Скоро открытие</span>

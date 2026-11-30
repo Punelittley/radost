@@ -29,17 +29,19 @@ export default function ContactsPage() {
             </p>
 
             <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
-              <Link
-                to="/services"
+              <a
+                href="https://lk.amango.ru"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#29251f] px-8 py-3 text-sm font-medium text-white transition-colors hover:bg-[#433c32]"
               >
-                Посмотреть услуги и прайс
-              </Link>
+                Онлайн-запись
+              </a>
               <Link
-                to="/"
+                to="/services"
                 className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#8f7a5d] px-8 py-3 text-sm font-medium text-[#29251f] transition-colors hover:bg-[#29251f] hover:text-white"
               >
-                На главную
+                Посмотреть услуги и прайс
               </Link>
             </div>
           </div>

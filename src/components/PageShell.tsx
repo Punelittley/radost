@@ -13,6 +13,9 @@ export default function PageShell({ children }: { children: ReactNode }) {
         <img src={logoImage} alt="Радость" />
         <p>Массаж, который возвращает к себе</p>
         <div>
+          <a href="https://lk.amango.ru" target="_blank" rel="noopener noreferrer">
+            Онлайн-запись
+          </a>
           <Link to="/contacts">Контакты</Link>
         </div>
       </footer>

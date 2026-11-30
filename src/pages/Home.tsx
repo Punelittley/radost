@@ -23,8 +23,7 @@ const services: Service[] = [
     price: "от 750 ₽",
     description:
       "Универсальная основа телесной терапии. Снимает мышечные спазмы, улучшает лимфоток и возвращает телу лёгкость.",
-    image:
-      "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1000&q=85",
+    image: heroImage,
     slug: "classic-massage",
   },
   {
@@ -134,11 +133,19 @@ export default function Home() {
             <br /> спокойствия внутри и вашего красивого самочувствия.
           </p>
           <div className="hero-actions">
-            <a className="button button-light" href="#services">
-              Выбрать ритуал <Arrow />
+            <a
+              className="button button-light"
+              href="https://lk.amango.ru"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Онлайн-запись
+            </a>
+            <a className="text-link light-link" href="#services">
+              Выбрать ритуал
             </a>
             <a className="text-link light-link" href="#about">
-              Познакомиться со студией
+              О студии
             </a>
           </div>
         </div>
@@ -317,8 +324,16 @@ export default function Home() {
           <p>
             Мы готовимся к открытию нашего камерного пространства. Скоро здесь появится точный адрес, телефон и возможность онлайн-записи на ритуалы.
           </p>
-          <div className="mt-8">
-            <Link to="/services" className="button button-light">
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+            <a
+              href="https://lk.amango.ru"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="button button-light"
+            >
+              Онлайн-запись
+            </a>
+            <Link to="/services" className="button button-dark" style={{ border: "1px solid rgba(255,255,255,0.3)" }}>
               Посмотреть прайс-лист
             </Link>
           </div>
