@@ -102,17 +102,43 @@ export default function ServicesCarousel() {
           onClick={() => scrollToIndex(Math.max(0, currentIndex - 1))}
           disabled={currentIndex === 0}
           aria-label="Предыдущая услуга"
-          className="grid size-11 place-items-center rounded-full border border-[#b8aa97] bg-[#f7f2e9] text-lg text-[#29251f] transition-all hover:bg-[#29251f] hover:text-white disabled:opacity-30 disabled:hover:bg-[#f7f2e9] disabled:hover:text-[#29251f]"
+          className="grid size-12 place-items-center rounded-full border border-[#bfae99] bg-[#fbf8f2] text-[#29251f] shadow-sm transition-all duration-300 hover:border-[#29251f] hover:bg-[#29251f] hover:text-white active:scale-95 disabled:pointer-events-none disabled:opacity-25"
         >
-          ←
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M19 12H5" />
+            <path d="M12 19l-7-7 7-7" />
+          </svg>
         </button>
         <button
           onClick={() => scrollToIndex(Math.min(carouselItems.length - 1, currentIndex + 1))}
           disabled={currentIndex === carouselItems.length - 1}
           aria-label="Следующая услуга"
-          className="grid size-11 place-items-center rounded-full border border-[#b8aa97] bg-[#f7f2e9] text-lg text-[#29251f] transition-all hover:bg-[#29251f] hover:text-white disabled:opacity-30 disabled:hover:bg-[#f7f2e9] disabled:hover:text-[#29251f]"
+          className="grid size-12 place-items-center rounded-full border border-[#bfae99] bg-[#fbf8f2] text-[#29251f] shadow-sm transition-all duration-300 hover:border-[#29251f] hover:bg-[#29251f] hover:text-white active:scale-95 disabled:pointer-events-none disabled:opacity-25"
         >
-          →
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M5 12h14" />
+            <path d="M12 5l7 7-7 7" />
+          </svg>
         </button>
       </div>
 

@@ -1,7 +1,6 @@
 interface OfferItem {
   number: string;
   title: string;
-  highlight: string;
   description: string;
 }
 
@@ -9,54 +8,49 @@ const offersList: OfferItem[] = [
   {
     number: "01",
     title: "Знакомство с мастером",
-    highlight: "−10%",
-    description: "на первое посещение",
+    description: "−10% на первое посещение",
   },
   {
     number: "02",
     title: "Приведи друга",
-    highlight: "−10%",
-    description: "каждому",
+    description: "−10% каждому",
   },
   {
     number: "03",
     title: "Фото-Отзыв",
-    highlight: "−5%",
-    description: "на следующую процедуру",
+    description: "−5% на следующую процедуру",
   },
   {
     number: "04",
     title: "День рождения",
-    highlight: "−15%",
-    description: "за три дня до и после",
+    description: "−15% за три дня до и после",
   },
 ];
 
 export default function SpecialOffers() {
   return (
     <div className="w-full">
-      {/* Сетка акций с крупными цифрами в стиле референса */}
-      <div className="grid gap-6 sm:grid-cols-2 lg:gap-8">
+      {/* Список акций без рамок и блоков — в точной стилистике референса */}
+      <div className="mx-auto max-w-3xl space-y-9 sm:space-y-12">
         {offersList.map((item) => (
           <div
             key={item.number}
-            className="group relative flex items-center overflow-hidden rounded-[28px] border border-[#dcd1c2] bg-[#fbf8f2] p-6 shadow-[0_8px_24px_rgba(46,41,35,0.04)] transition-all hover:shadow-[0_12px_32px_rgba(46,41,35,0.08)] sm:p-8"
+            className="flex items-center gap-4 sm:gap-8"
           >
-            {/* Большая цифра на фоне/слева в нежном пастельном оттенке */}
+            {/* Огромная цифра санс-сериф в нежно-сиреневом пастельном цвете */}
             <span
-              className="font-serif text-[84px] font-bold leading-none tracking-tight text-[#decde5] select-none shrink-0 w-24 sm:w-28 sm:text-[100px]"
+              className="font-sans text-[92px] font-bold leading-[0.8] tracking-tighter text-[#e8d7ef] select-none shrink-0 w-28 sm:w-40 sm:text-[130px] md:text-[150px]"
               aria-hidden="true"
             >
               {item.number}
             </span>
 
-            {/* Заголовок и описание скидки */}
-            <div className="relative z-10 pl-2 sm:pl-4">
-              <h3 className="font-sans text-xl font-bold tracking-tight text-[#29251f] sm:text-2xl">
+            {/* Текст: жирный заголовок и описание */}
+            <div className="flex flex-col justify-center">
+              <h3 className="font-sans text-xl font-bold tracking-tight text-[#1c1815] sm:text-2xl md:text-3xl">
                 {item.title}
               </h3>
-              <p className="mt-2 text-base font-medium text-[#4f4437] sm:text-lg">
-                <span className="font-bold text-[#86517e]">{item.highlight}</span>{" "}
+              <p className="mt-2 font-sans text-base font-normal text-[#362f27] sm:text-lg md:text-xl">
                 {item.description}
               </p>
             </div>
@@ -64,13 +58,13 @@ export default function SpecialOffers() {
         ))}
       </div>
 
-      {/* Кнопка онлайн-записи с применением акции */}
-      <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
+      {/* Кнопка онлайн-записи */}
+      <div className="mt-14 flex flex-wrap items-center justify-center gap-4">
         <a
           href="https://lk.amango.ru"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#29251f] px-8 text-sm font-semibold text-white shadow-md transition-all hover:bg-[#453e34] hover:scale-[1.02]"
+          className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#29251f] px-9 text-sm font-semibold text-white shadow-md transition-all hover:bg-[#453e34] hover:scale-[1.02]"
         >
           Записаться по акции онлайн
         </a>
