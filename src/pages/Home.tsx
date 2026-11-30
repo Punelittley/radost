@@ -4,6 +4,7 @@ import logoImage from "../assets/radost-logo.png";
 import CareSections from "../components/CareSections";
 import SiteHeader from "../components/SiteHeader";
 import ServicesCarousel from "../components/ServicesCarousel";
+import SpecialOffers from "../components/SpecialOffers";
 
 const benefits = [
   [
@@ -161,41 +162,7 @@ export default function Home() {
             </h2>
           </div>
         </div>
-        <div className="offer-grid">
-          <article className="offer-card offer-featured">
-            <span className="offer-tag">Первое знакомство</span>
-            <div>
-              <p className="offer-number">−20%</p>
-              <h3>На первый массаж</h3>
-              <p>Познакомьтесь со студией и своим мастером в комфортном ритме.</p>
-            </div>
-            <a href="#contacts">
-              Записаться
-            </a>
-          </article>
-          <article className="offer-card">
-            <span className="offer-tag">Выгодный курс</span>
-            <div>
-              <p className="offer-number">5 + 1</p>
-              <h3>Шестой сеанс в подарок</h3>
-              <p>При покупке курса из пяти массажей одной выбранной программы.</p>
-            </div>
-            <a href="#contacts">
-              Узнать подробнее
-            </a>
-          </article>
-          <article className="offer-card offer-soft">
-            <span className="offer-tag">Для двоих</span>
-            <div>
-              <p className="offer-number">−15%</p>
-              <h3>Радость, которой делятся</h3>
-              <p>Приходите вместе с близким человеком и замедлитесь вдвоём.</p>
-            </div>
-            <a href="#contacts">
-              Выбрать время
-            </a>
-          </article>
-        </div>
+        <SpecialOffers />
       </section>
 
       <CareSections />
