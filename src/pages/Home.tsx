@@ -1,32 +1,56 @@
 import { Link } from "react-router";
 import heroImage from "../assets/spa-hero.png";
 import logoImage from "../assets/radost-logo.png";
-import CareSections from "../components/CareSections";
+import teamAboutImg from "../assets/team-about.jpg";
+import courseMassageImg from "../assets/course-massage.jpg";
+import courseFaceImg from "../assets/course-face.jpg";
+import productOilsImg from "../assets/product-oils.jpg";
 import SiteHeader from "../components/SiteHeader";
 import ServicesCarousel from "../components/ServicesCarousel";
+import CardCarousel, { type CarouselCardItem } from "../components/CardCarousel";
 import SpecialOffers from "../components/SpecialOffers";
 
-const benefits = [
-  [
-    "01",
-    "С заботой о вас",
-    "Перед сеансом мы бережно уточняем запрос и подбираем подходящую технику.",
-  ],
-  [
-    "02",
-    "Опытные мастера",
-    "Дипломированные специалисты, которые слышат тело и работают деликатно.",
-  ],
-  [
-    "03",
-    "Тихое пространство",
-    "Тёплый свет, натуральные ароматы и никакой спешки — только ваш ритм.",
-  ],
+const coursesItems: CarouselCardItem[] = [
+  {
+    id: "course-massage",
+    title: "Массажное дело",
+    category: "Обучение",
+    image: courseMassageImg,
+    features: [
+      "Основы анатомии и мышечной системы",
+      "Постановка рук и базовые техники классического массажа",
+      "Практика на моделях под руководством преподавателя",
+    ],
+    ctaLabel: "Узнать о курсе",
+  },
+  {
+    id: "course-face",
+    title: "Массаж лица",
+    category: "Обучение",
+    image: courseFaceImg,
+    features: [
+      "Изучение схемы массажных линий и анатомии лица",
+      "Скульптурные и лимфодренажные приёмы",
+      "Индивидуальная отработка техники с постановкой рук",
+    ],
+    ctaLabel: "Узнать о курсе",
+  },
 ];
 
-function Arrow() {
-  return null;
-}
+const productsItems: CarouselCardItem[] = [
+  {
+    id: "product-oils",
+    title: "Эфирные масла",
+    category: "Для дома и ухода",
+    image: productOilsImg,
+    features: [
+      "Натуральные эфирные и базовые масла dōTERRA",
+      "Для ароматерапии, расслабления и домашнего ухода",
+      "Поможем подобрать аромат и состав под ваш запрос",
+    ],
+    ctaLabel: "Узнать наличие",
+  },
+];
 
 export default function Home() {
   return (
@@ -69,46 +93,40 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="intro section" id="about">
-        <div className="intro-copy">
-          <p className="eyebrow">Место, где можно выдохнуть</p>
-          <h2>
-            Мы верим, что забота о теле —
-            <br /> это не роскошь, а способ
-            <br /> <em>вернуться к себе</em>
-          </h2>
-          <p className="large-copy">
-            «Радость» — камерная студия массажа, созданная для вашего восстановления. Здесь нет
-            случайных деталей: от мягкого света до прикосновений мастера всё помогает замедлиться и
-            почувствовать себя.
-          </p>
-        </div>
-        <div className="benefit-grid">
-          {benefits.map(([number, title, text]) => (
-            <article className="benefit-card" key={number}>
-              <div>
-                <h3>{title}</h3>
-                <p>{text}</p>
-              </div>
-            </article>
-          ))}
+      <section className="section bg-[#f3efe7]" id="about">
+        <div className="mx-auto max-w-4xl">
+          <div className="intro-copy">
+            <p className="eyebrow">О нас</p>
+            <h2>
+              Место, где можно отдохнуть <em>и восстановить силы.</em>
+            </h2>
+            <p className="large-copy">
+              «Радость» — салон красоты и здоровья, где заботятся о вашей красоте, хорошем
+              самочувствии и настроении. Здесь вас ждут профессиональный уход, уютная атмосфера и
+              внимательное отношение к каждому гостю.
+            </p>
+          </div>
+          <div className="mt-10 overflow-hidden rounded-[28px] border border-[#d8cdbd] bg-[#fbf8f2] shadow-[0_12px_36px_rgba(46,41,35,0.08)]">
+            <img
+              src={teamAboutImg}
+              alt="Команда салона красоты и здоровья «Радость»"
+              className="w-full max-h-[640px] object-cover object-center"
+            />
+          </div>
         </div>
       </section>
 
       <section className="services section" id="services">
         <div className="section-heading">
           <div>
-            <p className="eyebrow">Ваше время для себя</p>
-            <h2>
-              Выберите свою <em>паузу</em>
-            </h2>
+            <h2>Услуги</h2>
           </div>
           <p>
             Каждый сеанс начинается с разговора. Мы подберём практику под ваш запрос и текущее
             состояние.
           </p>
         </div>
-        
+
         <ServicesCarousel />
 
         <div style={{ marginTop: "40px", display: "flex", justifyContent: "center" }}>
@@ -120,6 +138,19 @@ export default function Home() {
             Весь прайс-лист студии (16 услуг)
           </Link>
         </div>
+      </section>
+
+      <section className="services section" id="courses">
+        <div className="section-heading">
+          <div>
+            <h2>Курсы</h2>
+          </div>
+          <p>
+            Обучение массажным техникам и уходу за лицом с практикой и постановкой рук.
+          </p>
+        </div>
+
+        <CardCarousel items={coursesItems} />
       </section>
 
       <section className="results section" id="results">
@@ -165,32 +196,21 @@ export default function Home() {
         <SpecialOffers />
       </section>
 
-      <CareSections />
-
-      <section className="contact section" id="contacts">
-        <div className="contact-intro text-center mx-auto max-w-2xl">
-          <p className="eyebrow light">Будем рады встрече</p>
-          <h2>
-            Студия массажа <em>«Радость»</em>
-          </h2>
-          <p>
-            Мы готовимся к открытию нашего камерного пространства. Скоро здесь появится точный адрес, телефон и возможность онлайн-записи на ритуалы.
-          </p>
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
-            <a
-              href="https://lk.amango.ru"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="button button-light"
-            >
-              Онлайн-запись
-            </a>
-            <Link to="/services" className="button button-dark" style={{ border: "1px solid rgba(255,255,255,0.3)" }}>
-              Посмотреть прайс-лист
-            </Link>
+      <section className="services section" id="products">
+        <div className="section-heading">
+          <div>
+            <h2>Товары</h2>
           </div>
+          <p>
+            Натуральные средства для домашнего ухода и ароматерапии.
+          </p>
         </div>
-        <footer>
+
+        <CardCarousel items={productsItems} />
+      </section>
+
+      <section className="contact section" style={{ paddingTop: "36px", paddingBottom: "36px" }}>
+        <footer style={{ marginTop: 0, borderTop: "none", paddingTop: 0 }}>
           <img src={logoImage} alt="Радость" />
           <p>Массаж, который возвращает к себе</p>
           <a href="#home">Наверх ↑</a>

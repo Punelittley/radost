@@ -37,9 +37,9 @@ export default function SpecialOffers() {
             key={item.number}
             className="relative flex items-center"
           >
-            {/* Огромные полупрозрачные цифры санс-сериф */}
+            {/* Огромные полупрозрачные цифры санс-сериф в мягком коричневом оттенке */}
             <span
-              className="font-sans text-[125px] font-black leading-none tracking-tighter text-[#eddcf4] select-none shrink-0 pointer-events-none sm:text-[170px] md:text-[195px]"
+              className="font-sans text-[125px] font-black leading-none tracking-tighter text-[#d9c7b2] select-none shrink-0 pointer-events-none sm:text-[170px] md:text-[195px]"
               aria-hidden="true"
             >
               {item.number}
