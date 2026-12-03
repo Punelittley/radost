@@ -16,7 +16,7 @@ const carouselItems: CarouselCardItem[] = [
       "Сеансы 30, 60 и 90 минут",
     ],
     price: "от 750 ₽",
-    link: "/services",
+    link: "/services?category=massage",
     linkLabel: "Прайс",
   },
   {
@@ -31,7 +31,7 @@ const carouselItems: CarouselCardItem[] = [
       "Стерильный инструмент и чистота в каждом этапе",
     ],
     price: "от 900 ₽",
-    link: "/services",
+    link: "/services?category=nails",
     linkLabel: "Прайс",
   },
   {
@@ -46,7 +46,7 @@ const carouselItems: CarouselCardItem[] = [
       "Разовые тренировки и курсовые абонементы",
     ],
     price: "от 1 800 ₽",
-    link: "/services",
+    link: "/services?category=bubnovsky",
     linkLabel: "Прайс",
   },
 ];

@@ -172,7 +172,12 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
             </a>
 
             <div className="mt-4 flex flex-col gap-1 text-center text-xs text-white/60">
-              <span>Студия массажа «Радость» · Скоро открытие</span>
+              <span>г. Пермь, ул. Екатерининская, 165 · Пн–Пт 9–21, Сб 9–15</span>
+              <div className="flex items-center justify-center gap-3 text-white/80">
+                <a href="tel:+79082409827" className="hover:text-white">8 (908) 240-98-27</a>
+                <span>·</span>
+                <a href="tel:+79223042206" className="hover:text-white">+7 (922) 304-22-06</a>
+              </div>
             </div>
           </div>
         </div>

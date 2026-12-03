@@ -9,6 +9,7 @@ import SiteHeader from "../components/SiteHeader";
 import ServicesCarousel from "../components/ServicesCarousel";
 import CardCarousel, { type CarouselCardItem } from "../components/CardCarousel";
 import SpecialOffers from "../components/SpecialOffers";
+import ContactsBlock from "../components/ContactsBlock";
 
 const coursesItems: CarouselCardItem[] = [
   {
@@ -87,9 +88,9 @@ export default function Home() {
           </div>
         </div>
         <div className="hero-foot">
-          <span>Студия массажа «Радость»</span>
+          <span>г. Пермь, ул. Екатерининская, 165</span>
           <span className="hero-foot-line" />
-          <span>Скоро открытие</span>
+          <span>Пн–Пт 9:00–21:00 · Сб 9:00–15:00</span>
         </div>
       </section>
 
@@ -209,8 +210,17 @@ export default function Home() {
         <CardCarousel items={productsItems} />
       </section>
 
-      <section className="contact section" style={{ paddingTop: "36px", paddingBottom: "36px" }}>
-        <footer style={{ marginTop: 0, borderTop: "none", paddingTop: 0 }}>
+      <section className="contact section" id="contacts">
+        <div className="mb-12 text-center">
+          <p className="eyebrow light">Будем рады встрече</p>
+          <h2>
+            Контакты <em>и как нас найти</em>
+          </h2>
+        </div>
+
+        <ContactsBlock dark />
+
+        <footer>
           <img src={logoImage} alt="Радость" />
           <p>Массаж, который возвращает к себе</p>
           <a href="#home">Наверх ↑</a>

@@ -1,8 +1,7 @@
-import { useState } from "react";
-import { Link } from "react-router";
+import { Link, useSearchParams } from "react-router";
 import PageShell from "../components/PageShell";
 import EditorialImage from "../components/EditorialImage";
-import { categoriesMap, servicesData, type ServiceItem } from "../data/services";
+import { servicesData } from "../data/services";
 
 export const serviceDetails = servicesData.map((item) => ({
   slug: item.slug,
@@ -15,43 +14,34 @@ export const serviceDetails = servicesData.map((item) => ({
   details: item.details,
 }));
 
-export default function ServicesPage() {
-  const [activeCategory, setActiveCategory] = useState<string>("all");
+const categoryTitles: Record<string, string> = {
+  massage: "Массажные практики",
+  nails: "Ногтевой сервис",
+  bubnovsky: "Кинезиотерапия",
+};
 
-  const filteredServices = activeCategory === "all"
-    ? servicesData
-    : servicesData.filter((s) => s.category === activeCategory);
+export default function ServicesPage() {
+  const [searchParams] = useSearchParams();
+  const categoryParam = searchParams.get("category");
+
+  const filteredServices = categoryParam === "massage"
+    ? servicesData.filter((s) => s.category === "massage" || s.category === "face" || s.category === "special")
+    : categoryParam === "nails"
+    ? servicesData.filter((s) => s.category === "nails")
+    : categoryParam === "bubnovsky"
+    ? servicesData.filter((s) => s.category === "bubnovsky")
+    : servicesData;
+
+  const pageSubtitle = (categoryParam && categoryTitles[categoryParam]) || "Прайс-лист студии «Радость»";
 
   return (
     <PageShell>
       <section className="page-title services-page-title">
-        <p>Прайс-лист студии «Радость»</p>
+        <p>{pageSubtitle}</p>
         <h1>
           Услуги и забота
           <br />о вашем <em>теле и состоянии</em>
         </h1>
-      </section>
-
-      {/* Фильтр по категориям */}
-      <section className="bg-[#ede5d8] px-5 pt-8 pb-4 sm:px-10 lg:px-[7vw]">
-        <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
-          {categoriesMap.map((cat) => {
-            const isActive = activeCategory === cat.id;
-            return (
-              <button
-                key={cat.id}
-                onClick={() => setActiveCategory(cat.id)}
-                className={`rounded-full px-5 py-2.5 text-sm transition-all sm:text-base ${
-                  isActive
-                    ? "bg-[#29251f] text-white shadow-md"
-                    : "border border-[#bfae95] bg-[#f8f3ec] text-[#4d4437] hover:border-[#8e7a60]"
-                }`}
-              >
-                {cat.name}
-              </button>
-            );
-          })}
-        </div>
       </section>
 
       {/* Каталог услуг */}
