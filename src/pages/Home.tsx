@@ -111,7 +111,7 @@ export default function Home() {
             <img
               src={teamAboutImg}
               alt="Команда салона красоты и здоровья «Радость»"
-              className="w-full max-h-[640px] object-cover object-center"
+              className="h-[360px] w-full object-cover object-bottom sm:h-[480px] md:h-[540px]"
             />
           </div>
         </div>
