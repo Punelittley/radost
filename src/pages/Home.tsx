@@ -56,40 +56,49 @@ const productsItems: CarouselCardItem[] = [
 export default function Home() {
   return (
     <main>
-      <section className="hero" id="home" style={{ backgroundImage: `url(${heroImage})` }}>
-        <div className="hero-shade" />
-        <SiteHeader overlay />
+      <SiteHeader />
 
-        <div className="hero-content">
-          <p className="eyebrow light">Студия массажа и заботы о себе</p>
-          <h1>
-            Тишина, в которой
-            <br /> возвращается <em>радость</em>
-          </h1>
-          <p className="hero-copy">
-            Бережные массажные практики для лёгкости в теле,
-            <br /> спокойствия внутри и вашего красивого самочувствия.
-          </p>
-          <div className="hero-actions">
-            <a
-              className="button button-light"
-              href="https://lk.amango.ru"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Онлайн-запись
-            </a>
-            <a className="text-link light-link" href="#services">
-              Выбрать ритуал
-            </a>
-            <a className="text-link light-link" href="#about">
-              О студии
-            </a>
+      <section className="bg-[#24201a] px-5 pt-8 pb-12 text-white sm:px-10 sm:pt-12 sm:pb-16 lg:px-[5vw] lg:py-16" id="home">
+        <div className="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-12 lg:gap-12">
+          <div className="lg:col-span-7">
+            <p className="eyebrow light">Студия массажа и заботы о себе</p>
+            <h1 className="mt-4 font-serif text-5xl leading-[0.95] sm:text-6xl lg:text-7xl">
+              Тишина, в которой
+              <br /> возвращается <em className="text-[#c5aa82]">радость</em>
+            </h1>
+            <p className="mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-lg">
+              Бережные массажные практики для лёгкости в теле, спокойствия внутри и вашего красивого самочувствия.
+            </p>
+            <div className="hero-actions mt-8">
+              <a
+                className="button button-light"
+                href="https://lk.amango.ru"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Онлайн-запись
+              </a>
+              <a className="text-link light-link" href="#services">
+                Выбрать ритуал
+              </a>
+              <a className="text-link light-link" href="#about">
+                О студии
+              </a>
+            </div>
+          </div>
+
+          <div className="lg:col-span-5">
+            <img
+              src={heroImage}
+              alt="Мастер студии массажа «Радость»"
+              className="mx-auto h-auto w-full max-w-md rounded-[28px] border border-white/10 shadow-[0_20px_50px_rgba(0,0,0,0.45)] lg:max-w-full"
+            />
           </div>
         </div>
-        <div className="hero-foot">
+
+        <div className="mx-auto mt-12 flex max-w-6xl flex-wrap items-center gap-4 border-t border-white/10 pt-6 text-xs uppercase tracking-[0.14em] text-white/60 sm:gap-6">
           <span>г. Пермь, ул. Екатерининская, 165</span>
-          <span className="hero-foot-line" />
+          <span className="hidden h-px flex-1 bg-white/15 sm:block" />
           <span>Пн–Пт 9:00–21:00 · Сб 9:00–15:00</span>
         </div>
       </section>

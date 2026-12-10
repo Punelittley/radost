@@ -47,7 +47,7 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
   }, [open]);
 
   return (
-    <div className={overlay ? "relative z-30" : "relative z-30 bg-[#29251f]"}>
+    <div className="sticky top-0 z-40 border-b border-white/10 bg-[#24201a]/90 backdrop-blur-md">
       <header className="mx-auto flex min-h-20 w-full items-center justify-between px-5 text-white sm:px-10 lg:min-h-24 lg:px-[5vw]">
         {/* Логотип */}
         <Link
