@@ -103,7 +103,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section bg-[#f3efe7]" id="about">
+      <section className="section bg-[#f3efe7] pb-0" id="about" style={{ paddingBottom: 0 }}>
         <div className="mx-auto max-w-4xl">
           <div className="intro-copy">
             <p className="eyebrow">О нас</p>
@@ -116,11 +116,15 @@ export default function Home() {
               внимательное отношение к каждому гостю.
             </p>
           </div>
-          <div className="mt-10 overflow-hidden rounded-[28px] border border-[#d8cdbd] bg-[#fbf8f2] shadow-[0_12px_36px_rgba(46,41,35,0.08)]">
+          <div className="-mx-5 mt-8 sm:-mx-10 lg:mx-auto lg:mt-10 lg:max-w-3xl">
             <img
               src={teamAboutImg}
               alt="Команда салона красоты и здоровья «Радость»"
-              className="h-[360px] w-full object-cover object-bottom sm:h-[480px] md:h-[540px]"
+              className="block h-auto w-full"
+              style={{
+                maskImage: "linear-gradient(to bottom, transparent 0%, black 18%, black 100%)",
+                WebkitMaskImage: "linear-gradient(to bottom, transparent 0%, black 18%, black 100%)",
+              }}
             />
           </div>
         </div>
