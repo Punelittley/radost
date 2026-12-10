@@ -1,7 +1,7 @@
 import { Link } from "react-router";
 import heroImage from "../assets/spa-hero.png";
 import logoImage from "../assets/radost-logo.png";
-import teamAboutImg from "../assets/team-about.jpg";
+import teamAboutImg from "../assets/team-about.png";
 import courseMassageImg from "../assets/course-massage.jpg";
 import courseFaceImg from "../assets/course-face.jpg";
 import productOilsImg from "../assets/product-oils.jpg";
@@ -116,15 +116,11 @@ export default function Home() {
               внимательное отношение к каждому гостю.
             </p>
           </div>
-          <div className="-mx-5 mt-8 sm:-mx-10 lg:mx-auto lg:mt-10 lg:max-w-3xl">
+          <div className="mt-8 lg:mx-auto lg:mt-10 lg:max-w-3xl">
             <img
               src={teamAboutImg}
               alt="Команда салона красоты и здоровья «Радость»"
               className="block h-auto w-full"
-              style={{
-                maskImage: "linear-gradient(to bottom, transparent 0%, black 18%, black 100%)",
-                WebkitMaskImage: "linear-gradient(to bottom, transparent 0%, black 18%, black 100%)",
-              }}
             />
           </div>
         </div>
