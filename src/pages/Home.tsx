@@ -78,12 +78,20 @@ export default function Home() {
               >
                 Онлайн-запись
               </a>
-              <a className="text-link light-link" href="#services">
+              <button
+                type="button"
+                className="text-link light-link cursor-pointer bg-transparent"
+                onClick={() => document.getElementById("services")?.scrollIntoView({ behavior: "smooth" })}
+              >
                 Выбрать ритуал
-              </a>
-              <a className="text-link light-link" href="#about">
+              </button>
+              <button
+                type="button"
+                className="text-link light-link cursor-pointer bg-transparent"
+                onClick={() => document.getElementById("about")?.scrollIntoView({ behavior: "smooth" })}
+              >
                 О студии
-              </a>
+              </button>
             </div>
           </div>
 
@@ -232,7 +240,13 @@ export default function Home() {
         <footer>
           <img src={logoImage} alt="Радость" />
           <p>Массаж, который возвращает к себе</p>
-          <a href="#home">Наверх ↑</a>
+          <button
+            type="button"
+            onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+            className="cursor-pointer bg-transparent text-inherit transition-opacity hover:opacity-80"
+          >
+            Наверх ↑
+          </button>
         </footer>
       </section>
     </main>

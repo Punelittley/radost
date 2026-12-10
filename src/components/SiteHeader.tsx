@@ -122,26 +122,47 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
           id="mobile-navigation"
           role="dialog"
           aria-modal="true"
-          className="fixed inset-0 z-50 flex flex-col justify-between overflow-y-auto bg-[#24201a] p-5 text-white sm:p-8 lg:hidden"
+          className="fixed inset-0 z-50 flex flex-col overflow-y-auto bg-[#24201a] text-white lg:hidden"
         >
-          {/* Верхняя панель меню */}
-          <div className="flex items-center justify-between border-b border-white/15 pb-4">
-            <Link to="/" onClick={() => setOpen(false)} aria-label="Радость">
-              <img
-                src={logoImage}
-                alt="Радость"
-                className="h-12 w-16 object-contain brightness-0 invert"
-              />
-            </Link>
-            <button
-              onClick={() => setOpen(false)}
-              className="inline-flex min-h-10 items-center gap-2 rounded-full border border-white/50 bg-white/10 px-4 py-1.5 text-sm text-white focus-visible:outline-2 focus-visible:outline-white"
-              aria-label="Закрыть меню"
-            >
-              <span>Закрыть</span>
-              <span className="text-base leading-none" aria-hidden="true">✕</span>
-            </button>
+          {/* Верхняя панель меню — точная копия хедера, чтобы ничего не прыгало */}
+          <div className="border-b border-white/10">
+            <div className="mx-auto flex min-h-20 w-full items-center justify-between px-5 sm:px-10">
+              <Link
+                to="/"
+                onClick={() => setOpen(false)}
+                className="shrink-0 rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                aria-label="Радость — главная"
+              >
+                <img
+                  src={logoImage}
+                  alt="Радость"
+                  className="h-16 w-20 object-contain brightness-0 invert sm:h-20 sm:w-24"
+                />
+              </Link>
+
+              <div className="flex items-center gap-2.5 sm:gap-3">
+                <a
+                  href="https://lk.amango.ru"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setOpen(false)}
+                  className="inline-flex min-h-10 items-center justify-center rounded-full bg-[#f4ece1] px-4 py-2 text-xs font-semibold text-[#29251f] shadow-sm transition-all hover:bg-white sm:min-h-11 sm:px-5 sm:text-sm"
+                >
+                  Онлайн-запись
+                </a>
+                <button
+                  onClick={() => setOpen(false)}
+                  className="inline-flex min-h-10 shrink-0 items-center gap-2 rounded-full border border-white/40 bg-white/10 px-3.5 py-2 text-xs text-white transition-colors hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:min-h-11 sm:px-4 sm:text-sm"
+                  aria-label="Закрыть меню"
+                >
+                  <span>Закрыть</span>
+                  <span className="text-sm leading-none" aria-hidden="true">✕</span>
+                </button>
+              </div>
+            </div>
           </div>
+
+          <div className="flex flex-1 flex-col justify-between p-5 sm:p-8">
 
           {/* Список ссылок */}
           <nav className="my-auto flex flex-col divide-y divide-white/10 py-2">
@@ -181,6 +202,7 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
                 <a href="tel:+79223042206" className="hover:text-white">+7 (922) 304-22-06</a>
               </div>
             </div>
+          </div>
           </div>
         </div>
       )}
