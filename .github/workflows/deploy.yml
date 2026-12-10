@@ -44,7 +44,7 @@ jobs:
         run: pnpm build
         env:
           CI: "true"
-          BASE_PATH: "/radost/"
+          BASE_PATH: "/"
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
