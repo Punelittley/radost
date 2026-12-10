@@ -1,4 +1,5 @@
 import classicMassageImage from "../assets/hero-master.jpg";
+import kinesioImage from "../assets/service-kinesio.jpg";
 
 export type PriceTier = {
   duration: string;
@@ -286,7 +287,7 @@ export const servicesData: ServiceItem[] = [
     ],
     primaryPrice: "от 1 800 ₽",
     primaryDuration: "60 мин / абонементы",
-    image: "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1000&q=85",
+    image: kinesioImage,
     details: {
       indication: "Грыжи и протрузии, боли в пояснице и шее, восстановление после травм, укрепление мышечного корсета.",
       steps: [
