@@ -5,6 +5,7 @@ import lymphaticFaceImage from "../assets/lymphatic-face-massage.jpg";
 import aromatouchImage from "../assets/aromatouch-massage.jpg";
 import lymphaticBodyImage from "../assets/lymphatic-body-massage.jpg";
 import anticelluliteImage from "../assets/anticellulite-massage.jpg";
+import sportMassageImage from "../assets/sport-massage.jpg";
 
 export type PriceTier = {
   duration: string;
@@ -93,14 +94,14 @@ export const servicesData: ServiceItem[] = [
     title: "Спортивный массаж",
     category: "massage",
     categoryName: "Массаж тела",
-    shortDescription: "Интенсивная глубокая работа со связками и крупными мышцами для быстрого восстановления.",
-    fullDescription: "Силовая методика, разработанная для тех, кто активно тренируется или испытывает высокие физические нагрузки. Помогает быстрее вывести молочную кислоту, предотвратить крепатуру и вернуть эластичность сухожилиям.",
+    shortDescription: "Интенсивная глубокая работа с мышцами до, во время и после тренировок для разогрева и быстрого восстановления.",
+    fullDescription: "Процедуру можно делать до, во время и после тренировки. Перед нагрузкой спортивный массаж усиливает кровоток, разогревает мышцы, снимает с них напряжение и подготавливает к работе. После интенсивной работы, например, на беговой дорожке или с весами в тренажёрном зале, такой массаж способствует снятию мышечной боли, расслаблению, помогает быстрее восстановить силы.",
     durations: [
-      { duration: "60 минут", price: "1 500 – 2 500 ₽" },
+      { duration: "60 минут", price: "3 500 ₽" },
     ],
-    primaryPrice: "от 1 500 ₽",
+    primaryPrice: "3 500 ₽",
     primaryDuration: "60 мин",
-    image: "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1000&q=85",
+    image: sportMassageImage,
     details: {
       indication: "Интенсивные тренировки, забитость мышц, подготовка к соревнованиям или восстановление.",
       steps: [
