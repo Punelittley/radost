@@ -4,6 +4,7 @@ import thaiFootImage from "../assets/thai-foot-massage.jpg";
 import lymphaticFaceImage from "../assets/lymphatic-face-massage.jpg";
 import aromatouchImage from "../assets/aromatouch-massage.jpg";
 import lymphaticBodyImage from "../assets/lymphatic-body-massage.jpg";
+import anticelluliteImage from "../assets/anticellulite-massage.jpg";
 
 export type PriceTier = {
   duration: string;
@@ -111,18 +112,17 @@ export const servicesData: ServiceItem[] = [
   },
   {
     slug: "anti-cellulite-massage",
-    title: "Антицеллюлитный массаж",
+    title: "Антицеллюлитный ручной массаж",
     category: "massage",
     categoryName: "Массаж тела",
-    shortDescription: "Моделирующая методика для повышения тонуса кожи, лимфодренажа и уменьшения объёмов.",
-    fullDescription: "Эффективная скульптурирующая техника, направленная на усиление микроциркуляции в подкожно-жировом слое. Стимулирует выработку коллагена, ускоряет обмен веществ и заметно выравнивает микрорельеф кожи.",
+    shortDescription: "Процедура, направленная на улучшение состояния подкожной жировой клетчатки, стимуляцию лимфодренажа и кровообращения, а также уменьшение объёмов тела.",
+    fullDescription: "Процедура, направленная на улучшение состояния подкожной жировой клетчатки, стимуляцию лимфодренажа и кровообращения, а также уменьшение объёмов тела.",
     durations: [
-      { duration: "30 минут", price: "750 – 1 250 ₽" },
-      { duration: "60 минут", price: "1 500 – 2 500 ₽" },
+      { duration: "60 минут", price: "3 000 ₽" },
     ],
-    primaryPrice: "от 750 ₽",
-    primaryDuration: "30 / 60 мин",
-    image: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=85",
+    primaryPrice: "3 000 ₽",
+    primaryDuration: "60 мин",
+    image: anticelluliteImage,
     details: {
       indication: "Снижение тургора кожи, отёчность, локальные неровности рельефа, моделирование контуров тела.",
       steps: [
