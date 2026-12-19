@@ -1,4 +1,3 @@
-import classicMassageImage from "../assets/hero-master.jpg";
 import kinesioImage from "../assets/service-kinesio.jpg";
 import thaiFootImage from "../assets/thai-foot-massage.jpg";
 import lymphaticFaceImage from "../assets/lymphatic-face-massage.jpg";
@@ -11,6 +10,7 @@ import restorative60Image from "../assets/restorative-60-massage.jpg";
 import relax90Image from "../assets/relax-90-massage.jpg";
 import relax60Image from "../assets/relax-60-massage.jpg";
 import classic90Image from "../assets/classic-90-massage.jpg";
+import classic60Image from "../assets/classic-60-massage.jpg";
 
 export type PriceTier = {
   duration: string;
@@ -47,19 +47,18 @@ export const servicesData: ServiceItem[] = [
   // --- Массаж тела ---
   {
     slug: "classic-massage",
-    title: "Классический массаж",
+    title: "Классический массаж 60 минут",
     category: "massage",
     categoryName: "Массаж тела",
-    shortDescription: "Базовая техника для снятия мышечных спазмов, улучшения кровообращения и глубокого отдыха.",
-    fullDescription: "Классический массаж — проверенная временем основа телесной терапии. Плавные растирания, разминания и выжимания освобождают мышцы от скованности, нормализуют отток лимфы и возвращают ощущение лёгкости во всем теле. Интенсивность подбирается индивидуально под ваше состояние.",
+    shortDescription: "Классический массаж всего тела для снятия мышечных спазмов, улучшения кровообращения и глубокого отдыха.",
+    fullDescription: "Классический массаж всего тела — проверенная временем основа телесной терапии. Плавные растирания, разминания и выжимания освобождают мышцы от скованности, нормализуют отток лимфы и возвращают ощущение лёгкости во всем теле.",
     durations: [
-      { duration: "30 минут", price: "750 – 1 250 ₽" },
-      { duration: "60 минут", price: "1 500 – 3 000 ₽" },
-      { duration: "90 минут", price: "2 250 – 3 750 ₽" },
+      { duration: "60 минут (Начинающий мастер)", price: "1 500 ₽" },
+      { duration: "60 минут (Опытный мастер)", price: "2 500 ₽" },
     ],
-    primaryPrice: "от 750 ₽",
-    primaryDuration: "30 / 60 / 90 мин",
-    image: classicMassageImage,
+    primaryPrice: "1 500 – 2 500 ₽",
+    primaryDuration: "60 мин",
+    image: classic60Image,
     details: {
       indication: "Усталость, скованность в спине и шее, малоподвижный образ жизни, стресс.",
       steps: [
