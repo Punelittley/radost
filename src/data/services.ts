@@ -6,6 +6,7 @@ import aromatouchImage from "../assets/aromatouch-massage.jpg";
 import lymphaticBodyImage from "../assets/lymphatic-body-massage.jpg";
 import anticelluliteImage from "../assets/anticellulite-massage.jpg";
 import sportMassageImage from "../assets/sport-massage.jpg";
+import restorativeImage from "../assets/restorative-massage.jpg";
 
 export type PriceTier = {
   duration: string;
@@ -198,6 +199,29 @@ export const servicesData: ServiceItem[] = [
         "Мягкая подготовка и раскрытие основных лимфатических узлов.",
         "Плавные волнообразные движения по направлению лимфотока.",
         "Закрепление эстетического и оздоровительного эффекта.",
+      ],
+    },
+  },
+  {
+    slug: "restorative-massage",
+    title: "Восстанавливающий массаж",
+    category: "massage",
+    categoryName: "Массаж тела",
+    shortDescription: "Глубокий 90-минутный сеанс для полного восстановления сил, снятия накопленной усталости и возвращения гармонии.",
+    fullDescription: "Восстанавливающий массаж 90 минут — продолжительный и бережный сеанс для глубокого отдыха всего тела. Помогает снять хроническое мышечное напряжение, восстановить ресурс после нагрузок и вернуть ощущение внутренней лёгкости.",
+    durations: [
+      { duration: "90 минут (Начинающий мастер)", price: "4 250 ₽" },
+      { duration: "90 минут (Опытный мастер)", price: "5 500 ₽" },
+    ],
+    primaryPrice: "4 250 – 5 500 ₽",
+    primaryDuration: "90 мин",
+    image: restorativeImage,
+    details: {
+      indication: "Хроническая усталость, стресс, мышечное перенапряжение, потребность в полноценном отдыхе.",
+      steps: [
+        "Знакомство с мастером и подбор комфортной интенсивности.",
+        "Последовательная проработка спины, шеи, рук и ног в течение 90 минут.",
+        "Плавное завершение и время на спокойный отдых после сеанса.",
       ],
     },
   },
