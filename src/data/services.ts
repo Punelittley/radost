@@ -8,6 +8,7 @@ import anticelluliteImage from "../assets/anticellulite-massage.jpg";
 import sportMassageImage from "../assets/sport-massage.jpg";
 import restorativeImage from "../assets/restorative-massage.jpg";
 import restorative60Image from "../assets/restorative-60-massage.jpg";
+import relax90Image from "../assets/relax-90-massage.jpg";
 
 export type PriceTier = {
   duration: string;
@@ -246,6 +247,29 @@ export const servicesData: ServiceItem[] = [
         "Знакомство с мастером и подбор комфортной интенсивности.",
         "Проработка спины, шейно-воротниковой зоны и основных мышечных групп.",
         "Плавное завершение и отдых после сеанса.",
+      ],
+    },
+  },
+  {
+    slug: "relax-massage-90",
+    title: "Расслабляющий массаж 90 минут",
+    category: "massage",
+    categoryName: "Массаж тела",
+    shortDescription: "Нежный 90-минутный ритуал глубокого расслабления, снятия эмоционального напряжения и спокойного отдыха.",
+    fullDescription: "Расслабляющий массаж 90 минут — мягкая, обволакивающая практика для полного замедления, снятия стресса и восстановления внутреннего спокойствия.",
+    durations: [
+      { duration: "90 минут (Начинающий мастер)", price: "2 250 ₽" },
+      { duration: "90 минут (Опытный мастер)", price: "3 750 ₽" },
+    ],
+    primaryPrice: "2 250 – 3 750 ₽",
+    primaryDuration: "90 мин",
+    image: relax90Image,
+    details: {
+      indication: "Стресс, эмоциональная усталость, бессонница, потребность в глубоком релаксе.",
+      steps: [
+        "Создание уютной атмосферы и подбор мягкого аромата масла.",
+        "Плавные расслабляющие движения по всему телу в течение 90 минут.",
+        "Спокойное завершение и время для мягкого пробуждения.",
       ],
     },
   },
