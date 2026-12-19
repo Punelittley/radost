@@ -11,6 +11,7 @@ import relax90Image from "../assets/relax-90-massage.jpg";
 import relax60Image from "../assets/relax-60-massage.jpg";
 import classic90Image from "../assets/classic-90-massage.jpg";
 import classic60Image from "../assets/classic-60-massage.jpg";
+import honeyFaceImage from "../assets/honey-face-massage.jpg";
 
 export type PriceTier = {
   duration: string;
@@ -458,6 +459,28 @@ export const servicesData: ServiceItem[] = [
         "Разогрев тканей лёгкими поглаживающими движениями.",
         "Мягкое лимфодренажное воздействие сверху вниз: ото лба к подбородку и шее.",
         "Завершение процедуры лёгкими похлопываниями без сильного давления на кожу.",
+      ],
+    },
+  },
+  {
+    slug: "honey-face-massage",
+    title: "Медовый массаж лица",
+    category: "face",
+    categoryName: "Уход за лицом",
+    shortDescription: "Бережное массирование зон лица лёгкими, слегка похлопывающими и постукивающими движениями.",
+    fullDescription: "Медовый массаж лица — это массирование зон с более бережным отношением к коже. Во время сеанса движения лёгкие, слегка похлопывающие и постукивающие.",
+    durations: [
+      { duration: "30 минут", price: "1 500 ₽" },
+    ],
+    primaryPrice: "1 500 ₽",
+    primaryDuration: "30 мин",
+    image: honeyFaceImage,
+    details: {
+      indication: "Тусклый тон кожи, снижение упругости, потребность в мягком очищении и питании кожи лица.",
+      steps: [
+        "Бережная подготовка и очищение кожи лица.",
+        "Нанесение натурального мёда и мягкие похлопывающие, постукивающие движения.",
+        "Успокаивающий финальный уход.",
       ],
     },
   },
