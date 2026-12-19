@@ -42,6 +42,16 @@ export default function ServicesPage() {
           Услуги и забота
           <br />о вашем <em>теле и состоянии</em>
         </h1>
+        <div className="mt-6">
+          <a
+            href="https://vk.ru/bs.massage_perm"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-10 items-center rounded-full border border-[#8f7a5d] px-5 py-2 text-xs font-medium text-[#29251f] transition-colors hover:bg-[#29251f] hover:text-white sm:text-sm"
+          >
+            Все актуальные цены в сообществе ВКонтакте
+          </a>
+        </div>
       </section>
 
       {/* Каталог услуг */}
