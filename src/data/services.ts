@@ -3,6 +3,7 @@ import kinesioImage from "../assets/service-kinesio.jpg";
 import thaiFootImage from "../assets/thai-foot-massage.jpg";
 import lymphaticFaceImage from "../assets/lymphatic-face-massage.jpg";
 import aromatouchImage from "../assets/aromatouch-massage.jpg";
+import lymphaticBodyImage from "../assets/lymphatic-body-massage.jpg";
 
 export type PriceTier = {
   duration: string;
@@ -174,6 +175,28 @@ export const servicesData: ServiceItem[] = [
         "Улучшается сон и снимаются болевые ощущения в спине.",
         "Укрепляется мышечный тонус и улучшается работа пищеварения.",
         "Понижается артериальное давление (у гипертоников).",
+      ],
+    },
+  },
+  {
+    slug: "lymphatic-body-massage",
+    title: "Лимфодренажный массаж",
+    category: "massage",
+    categoryName: "Массаж тела",
+    shortDescription: "Ручной мануальный массаж без аппаратов для нормализации оттока лимфы, снятия отёков и лёгкости.",
+    fullDescription: "Ручной лимфодренажный массаж (мануальный) выполняется без использования медицинских аппаратов, а только при помощи рук массажиста. Лёгкие движения позволяют нормализовать отток лимфатической жидкости и получить эстетический и лечебный эффект.",
+    durations: [
+      { duration: "60 минут", price: "3 000 ₽" },
+    ],
+    primaryPrice: "3 000 ₽",
+    primaryDuration: "60 мин",
+    image: lymphaticBodyImage,
+    details: {
+      indication: "Отёчность, застой жидкости, чувство тяжести в теле, восстановление тонуса кожи.",
+      steps: [
+        "Мягкая подготовка и раскрытие основных лимфатических узлов.",
+        "Плавные волнообразные движения по направлению лимфотока.",
+        "Закрепление эстетического и оздоровительного эффекта.",
       ],
     },
   },
