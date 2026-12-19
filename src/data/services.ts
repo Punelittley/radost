@@ -10,6 +10,7 @@ import restorativeImage from "../assets/restorative-massage.jpg";
 import restorative60Image from "../assets/restorative-60-massage.jpg";
 import relax90Image from "../assets/relax-90-massage.jpg";
 import relax60Image from "../assets/relax-60-massage.jpg";
+import classic90Image from "../assets/classic-90-massage.jpg";
 
 export type PriceTier = {
   duration: string;
@@ -66,6 +67,29 @@ export const servicesData: ServiceItem[] = [
         "Мягкий разогрев тканей с натуральным питательным маслом.",
         "Последовательная глубокая проработка мышц спины, шейно-воротниковой зоны и конечностей.",
         "Финальные успокаивающие поглаживания и отдых с чашкой тёплой воды.",
+      ],
+    },
+  },
+  {
+    slug: "classic-massage-90",
+    title: "Классический массаж 90 минут",
+    category: "massage",
+    categoryName: "Массаж тела",
+    shortDescription: "Полноценный 90-минутный классический сеанс для глубокой проработки всего тела, снятия спазмов и восстановления лёгкости.",
+    fullDescription: "Классический массаж 90 минут — расширенный сеанс телесной терапии, позволяющий тщательно проработать каждую группу мышц от головы до стоп, снять скованность и вернуть телу свободу движений.",
+    durations: [
+      { duration: "90 минут (Начинающий мастер)", price: "2 250 ₽" },
+      { duration: "90 минут (Опытный мастер)", price: "3 750 ₽" },
+    ],
+    primaryPrice: "2 250 – 3 750 ₽",
+    primaryDuration: "90 мин",
+    image: classic90Image,
+    details: {
+      indication: "Усталость, скованность в спине и шее, малоподвижный образ жизни, стресс.",
+      steps: [
+        "Короткая беседа с мастером и подбор комфортной интенсивности.",
+        "Глубокая последовательная проработка всего тела в течение 90 минут.",
+        "Финальные успокаивающие поглаживания и спокойный отдых.",
       ],
     },
   },
