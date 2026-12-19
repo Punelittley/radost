@@ -7,6 +7,7 @@ import lymphaticBodyImage from "../assets/lymphatic-body-massage.jpg";
 import anticelluliteImage from "../assets/anticellulite-massage.jpg";
 import sportMassageImage from "../assets/sport-massage.jpg";
 import restorativeImage from "../assets/restorative-massage.jpg";
+import restorative60Image from "../assets/restorative-60-massage.jpg";
 
 export type PriceTier = {
   duration: string;
@@ -204,7 +205,7 @@ export const servicesData: ServiceItem[] = [
   },
   {
     slug: "restorative-massage",
-    title: "Восстанавливающий массаж",
+    title: "Восстанавливающий массаж 90 минут",
     category: "massage",
     categoryName: "Массаж тела",
     shortDescription: "Глубокий 90-минутный сеанс для полного восстановления сил, снятия накопленной усталости и возвращения гармонии.",
@@ -222,6 +223,29 @@ export const servicesData: ServiceItem[] = [
         "Знакомство с мастером и подбор комфортной интенсивности.",
         "Последовательная проработка спины, шеи, рук и ног в течение 90 минут.",
         "Плавное завершение и время на спокойный отдых после сеанса.",
+      ],
+    },
+  },
+  {
+    slug: "restorative-massage-60",
+    title: "Восстанавливающий массаж 60 минут",
+    category: "massage",
+    categoryName: "Массаж тела",
+    shortDescription: "Часовой сеанс для снятия мышечного напряжения, отдыха и восстановления сил.",
+    fullDescription: "Восстанавливающий массаж 60 минут — сбалансированный часовой сеанс для проработки основных зон напряжения, снятия усталости и возвращения лёгкости телу.",
+    durations: [
+      { duration: "60 минут (Начинающий мастер)", price: "2 500 ₽" },
+      { duration: "60 минут (Опытный мастер)", price: "3 750 ₽" },
+    ],
+    primaryPrice: "2 500 – 3 750 ₽",
+    primaryDuration: "60 мин",
+    image: restorative60Image,
+    details: {
+      indication: "Усталость, скованность в спине и шее, стресс, восстановление после нагрузок.",
+      steps: [
+        "Знакомство с мастером и подбор комфортной интенсивности.",
+        "Проработка спины, шейно-воротниковой зоны и основных мышечных групп.",
+        "Плавное завершение и отдых после сеанса.",
       ],
     },
   },
