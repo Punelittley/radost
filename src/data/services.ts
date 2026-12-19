@@ -9,6 +9,7 @@ import sportMassageImage from "../assets/sport-massage.jpg";
 import restorativeImage from "../assets/restorative-massage.jpg";
 import restorative60Image from "../assets/restorative-60-massage.jpg";
 import relax90Image from "../assets/relax-90-massage.jpg";
+import relax60Image from "../assets/relax-60-massage.jpg";
 
 export type PriceTier = {
   duration: string;
@@ -270,6 +271,29 @@ export const servicesData: ServiceItem[] = [
         "Создание уютной атмосферы и подбор мягкого аромата масла.",
         "Плавные расслабляющие движения по всему телу в течение 90 минут.",
         "Спокойное завершение и время для мягкого пробуждения.",
+      ],
+    },
+  },
+  {
+    slug: "relax-massage-60",
+    title: "Расслабляющий массаж 60 минут",
+    category: "massage",
+    categoryName: "Массаж тела",
+    shortDescription: "Часовой ритуал мягкого расслабления для снятия стресса и восстановления лёгкости.",
+    fullDescription: "Расслабляющий массаж 60 минут — бережный часовой сеанс с тёплым маслом, помогающий отпустить суету, снять напряжение и отдохнуть.",
+    durations: [
+      { duration: "60 минут (Начинающий мастер)", price: "1 500 ₽" },
+      { duration: "60 минут (Опытный мастер)", price: "2 500 ₽" },
+    ],
+    primaryPrice: "1 500 – 2 500 ₽",
+    primaryDuration: "60 мин",
+    image: relax60Image,
+    details: {
+      indication: "Стресс, эмоциональная усталость, напряжённость в теле, потребность в отдыхе.",
+      steps: [
+        "Знакомство с мастером и подбор комфортной интенсивности.",
+        "Плавные расслабляющие движения по всему телу в течение 60 минут.",
+        "Спокойное завершение и время для отдыха.",
       ],
     },
   },
