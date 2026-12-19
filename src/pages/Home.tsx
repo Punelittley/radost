@@ -134,6 +134,18 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="offers section" id="offers">
+        <div className="section-heading offers-heading">
+          <div>
+            <p className="eyebrow">Приятные поводы</p>
+            <h2>
+              Акции и <em>предложения</em>
+            </h2>
+          </div>
+        </div>
+        <SpecialOffers />
+      </section>
+
       <section className="services section" id="services">
         <div className="section-heading">
           <div>
@@ -171,6 +183,19 @@ export default function Home() {
         <CardCarousel items={coursesItems} />
       </section>
 
+      <section className="services section" id="products">
+        <div className="section-heading">
+          <div>
+            <h2>Товары</h2>
+          </div>
+          <p>
+            Натуральные средства для домашнего ухода и ароматерапии.
+          </p>
+        </div>
+
+        <CardCarousel items={productsItems} />
+      </section>
+
       <section className="results section" id="results">
         <div className="results-head">
           <div>
@@ -200,31 +225,6 @@ export default function Home() {
           ощущение осталось со мной».
           <span>— Гость студии «Радость»</span>
         </p>
-      </section>
-
-      <section className="offers section" id="offers">
-        <div className="section-heading offers-heading">
-          <div>
-            <p className="eyebrow">Приятные поводы</p>
-            <h2>
-              Акции и <em>предложения</em>
-            </h2>
-          </div>
-        </div>
-        <SpecialOffers />
-      </section>
-
-      <section className="services section" id="products">
-        <div className="section-heading">
-          <div>
-            <h2>Товары</h2>
-          </div>
-          <p>
-            Натуральные средства для домашнего ухода и ароматерапии.
-          </p>
-        </div>
-
-        <CardCarousel items={productsItems} />
       </section>
 
       <section className="contact section" id="contacts">
