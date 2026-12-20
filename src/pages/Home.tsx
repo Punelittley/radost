@@ -58,56 +58,72 @@ export default function Home() {
     <main>
       <SiteHeader />
 
-      <section className="bg-[#24201a] px-5 pt-8 pb-12 text-white sm:px-10 sm:pt-12 sm:pb-16 lg:px-[5vw] lg:py-16" id="home">
-        <div className="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-12 lg:gap-12">
-          <div className="lg:col-span-7">
-            <p className="eyebrow light">Студия массажа и заботы о себе</p>
-            <h1 className="mt-4 font-serif text-5xl leading-[0.95] sm:text-6xl lg:text-7xl">
-              Тишина, в которой
-              <br /> возвращается <em className="text-[#c5aa82]">радость</em>
-            </h1>
-            <p className="mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-lg">
-              Бережные массажные практики для лёгкости в теле, спокойствия внутри и вашего красивого самочувствия.
-            </p>
-            <div className="hero-actions mt-8">
-              <a
-                className="button button-light"
-                href="https://lk.amango.ru"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Онлайн-запись
-              </a>
-              <button
-                type="button"
-                className="text-link light-link cursor-pointer bg-transparent"
-                onClick={() => document.getElementById("services")?.scrollIntoView({ behavior: "smooth" })}
-              >
-                Выбрать ритуал
-              </button>
-              <button
-                type="button"
-                className="text-link light-link cursor-pointer bg-transparent"
-                onClick={() => document.getElementById("about")?.scrollIntoView({ behavior: "smooth" })}
-              >
-                О студии
-              </button>
+      <section className="relative overflow-hidden bg-[#24201a] text-white" id="home">
+        {/* Фото на фоне текста в естественных пропорциях, без растягивания на весь экран */}
+        <div className="relative mx-auto max-w-3xl">
+          <img
+            src={heroImage}
+            alt="Мастер студии массажа «Радость»"
+            className="block h-auto min-h-[500px] w-full object-cover object-center sm:min-h-[560px]"
+          />
+          <div
+            className="pointer-events-none absolute inset-0"
+            style={{
+              background:
+                "linear-gradient(180deg, rgba(36,32,26,0.52) 0%, rgba(36,32,26,0.34) 45%, rgba(36,32,26,0.82) 100%)",
+            }}
+          />
+          <div
+            className="pointer-events-none absolute inset-y-0 left-0 hidden w-24 sm:block"
+            style={{ background: "linear-gradient(90deg, #24201a 0%, transparent 100%)" }}
+          />
+          <div
+            className="pointer-events-none absolute inset-y-0 right-0 hidden w-24 sm:block"
+            style={{ background: "linear-gradient(270deg, #24201a 0%, transparent 100%)" }}
+          />
+
+          <div className="absolute inset-0 flex flex-col justify-between px-5 py-8 sm:px-10 sm:py-12">
+            <div className="my-auto">
+              <p className="eyebrow light">Студия массажа и заботы о себе</p>
+              <h1 className="mt-3 font-serif text-4xl leading-[0.95] sm:text-6xl lg:text-7xl">
+                Тишина, в которой
+                <br /> возвращается <em className="text-[#c5aa82]">радость</em>
+              </h1>
+              <p className="mt-4 max-w-lg text-sm leading-relaxed text-white/90 sm:mt-6 sm:text-lg">
+                Бережные массажные практики для лёгкости в теле, спокойствия внутри и вашего красивого самочувствия.
+              </p>
+              <div className="hero-actions mt-6 sm:mt-8">
+                <a
+                  className="button button-light"
+                  href="https://lk.amango.ru"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Онлайн-запись
+                </a>
+                <button
+                  type="button"
+                  className="text-link light-link cursor-pointer bg-transparent"
+                  onClick={() => document.getElementById("services")?.scrollIntoView({ behavior: "smooth" })}
+                >
+                  Выбрать ритуал
+                </button>
+                <button
+                  type="button"
+                  className="text-link light-link cursor-pointer bg-transparent"
+                  onClick={() => document.getElementById("about")?.scrollIntoView({ behavior: "smooth" })}
+                >
+                  О студии
+                </button>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-3 border-t border-white/15 pt-4 text-[11px] uppercase tracking-[0.14em] text-white/75 sm:gap-6 sm:text-xs">
+              <span>г. Пермь, ул. Екатерининская, 165</span>
+              <span className="hidden h-px flex-1 bg-white/20 sm:block" />
+              <span>Пн–Пт 9:00–21:00 · Сб 9:00–15:00</span>
             </div>
           </div>
-
-          <div className="lg:col-span-5">
-            <img
-              src={heroImage}
-              alt="Мастер студии массажа «Радость»"
-              className="mx-auto h-auto w-full max-w-md rounded-[28px] border border-white/10 shadow-[0_20px_50px_rgba(0,0,0,0.45)] lg:max-w-full"
-            />
-          </div>
-        </div>
-
-        <div className="mx-auto mt-12 flex max-w-6xl flex-wrap items-center gap-4 border-t border-white/10 pt-6 text-xs uppercase tracking-[0.14em] text-white/60 sm:gap-6">
-          <span>г. Пермь, ул. Екатерининская, 165</span>
-          <span className="hidden h-px flex-1 bg-white/15 sm:block" />
-          <span>Пн–Пт 9:00–21:00 · Сб 9:00–15:00</span>
         </div>
       </section>
 
