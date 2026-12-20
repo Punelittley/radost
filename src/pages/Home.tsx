@@ -118,9 +118,8 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="flex flex-wrap items-center gap-3 border-t border-white/15 pt-4 text-[11px] uppercase tracking-[0.14em] text-white/75 sm:gap-6 sm:text-xs">
+            <div className="flex flex-wrap items-center justify-between gap-3 pt-4 text-[11px] uppercase tracking-[0.14em] text-white/75 sm:gap-6 sm:text-xs">
               <span>г. Пермь, ул. Екатерининская, 165</span>
-              <span className="hidden h-px flex-1 bg-white/20 sm:block" />
               <span>Пн–Пт 9:00–21:00 · Сб 9:00–15:00</span>
             </div>
           </div>
