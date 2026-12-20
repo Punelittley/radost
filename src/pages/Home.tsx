@@ -145,12 +145,16 @@ export default function Home() {
               src={teamAboutImg}
               alt="Команда салона красоты и здоровья «Радость»"
               className="block h-auto w-full"
+              style={{
+                maskImage: "linear-gradient(to bottom, black 0%, black 86%, transparent 100%)",
+                WebkitMaskImage: "linear-gradient(to bottom, black 0%, black 86%, transparent 100%)",
+              }}
             />
           </div>
         </div>
       </section>
 
-      <section className="offers section" id="offers">
+      <section className="offers section" id="offers" style={{ paddingTop: "64px" }}>
         <div className="section-heading offers-heading">
           <div>
             <p className="eyebrow">Приятные поводы</p>
