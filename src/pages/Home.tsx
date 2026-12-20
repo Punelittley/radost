@@ -1,7 +1,7 @@
 import { Link } from "react-router";
 import heroImage from "../assets/spa-hero.png";
 import logoImage from "../assets/radost-logo.png";
-import teamAboutImg from "../assets/team-about.png";
+import teamAboutImg from "../assets/eto.png";
 import courseMassageImg from "../assets/course-massage.jpg";
 import courseFaceImg from "../assets/course-face.jpg";
 import productOilsImg from "../assets/product-oils.jpg";
