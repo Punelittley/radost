@@ -101,11 +101,13 @@ export const servicesData: ServiceItem[] = [
     shortDescription: "Терапевтическая проработка проблемных зон для восстановления подвижности и устранения боли.",
     fullDescription: "Направленная оздоровительная процедура, ориентированная на устранение гипертонуса мышц, триггерных точек, последствий травм или остеохондроза. Способствует восстановлению естественной подвижности суставов и облегчению болевого синдрома.",
     durations: [
-      { duration: "60 минут", price: "3 000 ₽" },
-      { duration: "90 минут", price: "4 500 – 7 500 ₽" },
+      { duration: "60 минут", price: "5 000 ₽" },
+      { duration: "90 минут", price: "7 500 ₽" },
+      { duration: "Абонемент 5 сеансов", price: "22 500 ₽" },
+      { duration: "Абонемент 7 сеансов", price: "31 500 ₽" },
     ],
-    primaryPrice: "от 3 000 ₽",
-    primaryDuration: "60 / 90 мин",
+    primaryPrice: "5 000 – 7 500 ₽",
+    primaryDuration: "60 / 90 мин / абонементы",
     image: "https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=1000&q=85",
     details: {
       indication: "Боли в спине, остеохондроз, мышечные блоки, реабилитационный период.",
@@ -516,12 +518,12 @@ export const servicesData: ServiceItem[] = [
     shortDescription: "Безопасное восстановление спины и суставов на декомпрессионном тренажере с инструктором.",
     fullDescription: "Занятия по авторской методике кинезитерапии на специальном многофункциональном тренажере Бубновского. Упражнения выполняются в режиме декомпрессии (без осевой нагрузки на позвоночник), что укрепляет глубокие околопозвоночные мышцы и снимает спазмы.",
     durations: [
-      { duration: "60 минут (разовая)", price: "1 800 ₽" },
-      { duration: "Абонемент 7 занятий", price: "10 500 ₽" },
-      { duration: "Абонемент 10 занятий", price: "15 000 ₽" },
-      { duration: "Сплит на 2 человек (1 ч 20 мин)", price: "2 500 ₽" },
+      { duration: "Первая тренировка (−50%)", price: "1 000 ₽" },
+      { duration: "Разовая тренировка 60 мин", price: "2 000 ₽" },
+      { duration: "Абонемент 7 тренировок", price: "12 600 ₽" },
+      { duration: "Абонемент 10 тренировок", price: "18 000 ₽" },
     ],
-    primaryPrice: "от 1 800 ₽",
+    primaryPrice: "2 000 ₽",
     primaryDuration: "60 мин / абонементы",
     image: kinesioImage,
     details: {
@@ -544,9 +546,9 @@ export const servicesData: ServiceItem[] = [
     shortDescription: "Классический или комбинированный гигиенический маникюр, опил формы и уход за кутикулой.",
     fullDescription: "Чистый и аккуратный уход за руками. Включает бережную обработку ногтевой пластины, придание красивой формы свободному краю, удаление кутикулы и увлажняющее масло.",
     durations: [
-      { duration: "45–60 минут", price: "900 ₽" },
+      { duration: "45–60 минут", price: "1 100 ₽" },
     ],
-    primaryPrice: "900 ₽",
+    primaryPrice: "1 100 ₽",
     primaryDuration: "45–60 мин",
     image: "https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=1000&q=85",
     details: {
@@ -566,9 +568,9 @@ export const servicesData: ServiceItem[] = [
     shortDescription: "Безупречный маникюр с выравниванием базой и стойким цветным гель-лаком.",
     fullDescription: "Популярнейшая услуга для стойкого и глянцевого результата до 3–4 недель. Включает полный гигиенический маникюр, укрепление и выравнивание ногтевой пластины базой и покрытие премиальным гель-лаком.",
     durations: [
-      { duration: "90–120 минут", price: "1 500 ₽" },
+      { duration: "90–120 минут", price: "1 700 ₽" },
     ],
-    primaryPrice: "1 500 ₽",
+    primaryPrice: "1 700 ₽",
     primaryDuration: "90–120 мин",
     image: "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1000&q=85",
     details: {

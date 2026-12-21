@@ -4,6 +4,8 @@ import logoImage from "../assets/radost-logo.png";
 import teamAboutImg from "../assets/eto.png";
 import courseMassageImg from "../assets/course-massage.jpg";
 import courseFaceImg from "../assets/course-face.jpg";
+import classic60Img from "../assets/classic-60-massage.jpg";
+import honeyFaceImg from "../assets/honey-face-massage.jpg";
 import productOilsImg from "../assets/product-oils.jpg";
 import SiteHeader from "../components/SiteHeader";
 import ServicesCarousel from "../components/ServicesCarousel";
@@ -13,14 +15,15 @@ import ContactsBlock from "../components/ContactsBlock";
 
 const coursesItems: CarouselCardItem[] = [
   {
-    id: "course-massage",
-    title: "Массажное дело",
+    id: "course-classic",
+    title: "Классический массаж",
     category: "Обучение",
-    image: courseMassageImg,
+    price: "50 000 ₽",
+    image: classic60Img,
     features: [
-      "Основы анатомии и мышечной системы",
-      "Постановка рук и базовые техники классического массажа",
-      "Практика на моделях под руководством преподавателя",
+      "10 занятий по 3 часа",
+      "График: 3 раза в неделю",
+      "Постановка рук и практика классических приёмов",
     ],
     ctaLabel: "Узнать о курсе",
   },
@@ -28,11 +31,64 @@ const coursesItems: CarouselCardItem[] = [
     id: "course-face",
     title: "Массаж лица",
     category: "Обучение",
+    price: "30 000 ₽",
     image: courseFaceImg,
     features: [
+      "6 занятий по 3 часа",
       "Изучение схемы массажных линий и анатомии лица",
-      "Скульптурные и лимфодренажные приёмы",
       "Индивидуальная отработка техники с постановкой рук",
+    ],
+    ctaLabel: "Узнать о курсе",
+  },
+  {
+    id: "course-massage",
+    title: "Массажное дело",
+    category: "Обучение",
+    price: "75 000 ₽",
+    image: courseMassageImg,
+    features: [
+      "15 занятий по 3 часа",
+      "Основы анатомии, мышечной системы и техник массажа",
+      "Практика на моделях под руководством преподавателя",
+    ],
+    ctaLabel: "Узнать о курсе",
+  },
+  {
+    id: "course-cupping",
+    title: "Баночный массаж",
+    category: "Обучение",
+    price: "15 000 ₽",
+    image: courseMassageImg,
+    features: [
+      "5 дней по 3 часа",
+      "Вакуумная техника и работа с проблемными зонами",
+      "Практическая отработка на моделях",
+    ],
+    ctaLabel: "Узнать о курсе",
+  },
+  {
+    id: "course-honey",
+    title: "Медовый массаж",
+    category: "Обучение",
+    price: "10 000 ₽",
+    image: honeyFaceImg,
+    features: [
+      "2 дня по 3 часа",
+      "Техники бережной работы с мёдом",
+      "Постановка рук и закрепление навыка",
+    ],
+    ctaLabel: "Узнать о курсе",
+  },
+  {
+    id: "course-guasha",
+    title: "Гуаша",
+    category: "Обучение",
+    price: "5 000 ₽",
+    image: courseFaceImg,
+    features: [
+      "1 день · 3 часа",
+      "Работа скребком Гуаша по массажным линиям",
+      "Интенсивная практика за одно занятие",
     ],
     ctaLabel: "Узнать о курсе",
   },
