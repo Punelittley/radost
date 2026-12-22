@@ -13,6 +13,7 @@ export interface CarouselCardItem {
   linkLabel?: string;
   ctaLabel?: string;
   ctaHref?: string;
+  imageAspect?: "4/3" | "square";
 }
 
 interface CardCarouselProps {
@@ -101,7 +102,9 @@ export default function CardCarousel({ items }: CardCarouselProps) {
                   <img
                     src={item.image}
                     alt={item.title}
-                    className="aspect-[4/3] w-full object-cover transition-transform duration-500 hover:scale-[1.02]"
+                    className={`w-full transition-transform duration-500 hover:scale-[1.02] ${
+                      item.imageAspect === "square" ? "aspect-square object-cover" : "aspect-[4/3] object-cover"
+                    }`}
                     loading="lazy"
                   />
                 </div>

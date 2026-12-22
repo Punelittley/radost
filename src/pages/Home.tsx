@@ -6,7 +6,7 @@ import courseMassageImg from "../assets/course-massage.jpg";
 import courseFaceImg from "../assets/course-face.jpg";
 import classic60Img from "../assets/classic-60-massage.jpg";
 import honeyFaceImg from "../assets/honey-face-massage.jpg";
-import productOilsImg from "../assets/product-oils.jpg";
+import { oilsItems } from "../data/oils";
 import SiteHeader from "../components/SiteHeader";
 import ServicesCarousel from "../components/ServicesCarousel";
 import CardCarousel, { type CarouselCardItem } from "../components/CardCarousel";
@@ -91,21 +91,6 @@ const coursesItems: CarouselCardItem[] = [
       "Интенсивная практика за одно занятие",
     ],
     ctaLabel: "Узнать о курсе",
-  },
-];
-
-const productsItems: CarouselCardItem[] = [
-  {
-    id: "product-oils",
-    title: "Эфирные масла",
-    category: "Для дома и ухода",
-    image: productOilsImg,
-    features: [
-      "Натуральные эфирные и базовые масла dōTERRA",
-      "Для ароматерапии, расслабления и домашнего ухода",
-      "Поможем подобрать аромат и состав под ваш запрос",
-    ],
-    ctaLabel: "Узнать наличие",
   },
 ];
 
@@ -264,11 +249,11 @@ export default function Home() {
             <h2>Товары</h2>
           </div>
           <p>
-            Натуральные средства для домашнего ухода и ароматерапии.
+            Натуральные эфирные масла dōTERRA для домашнего ухода, расслабления и ароматерапии.
           </p>
         </div>
 
-        <CardCarousel items={productsItems} />
+        <CardCarousel items={oilsItems} />
       </section>
 
       <section className="results section" id="results">
