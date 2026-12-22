@@ -5,7 +5,7 @@ export default function OffersPage() {
   return (
     <PageShell>
       <section className="page-title">
-        <p>Акции и скидки студии «Радость»</p>
+        <p>Акции и скидки салона «Радость»</p>
         <h1>
           Больше поводов
           <br />
@@ -32,7 +32,7 @@ export default function OffersPage() {
           <span className="text-xs uppercase tracking-widest text-[#d8c5a4]">Особенный подарок</span>
           <h2 className="mt-4 font-serif text-4xl sm:text-5xl lg:text-6xl">
             Подарочный сертификат<br />
-            <em>в студию «Радость»</em>
+            <em>в салон «Радость»</em>
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-[#c7bdae]">
             Дарите не просто вещи — дарите лёгкость, заботу и часы настоящего спокойствия. Сертификат можно оформить на любую сумму, сеанс массажа, абонемент или маникюр.

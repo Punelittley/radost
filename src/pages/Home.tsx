@@ -104,7 +104,7 @@ export default function Home() {
         <div className="relative mx-auto max-w-3xl">
           <img
             src={heroImage}
-            alt="Мастер студии массажа «Радость»"
+            alt="Мастер салона массажа «Радость»"
             className="block h-auto min-h-[500px] w-full object-cover object-center sm:min-h-[560px]"
           />
           <div
@@ -125,7 +125,7 @@ export default function Home() {
 
           <div className="absolute inset-0 flex flex-col justify-between px-5 py-8 sm:px-10 sm:py-12">
             <div className="my-auto">
-              <p className="eyebrow light">Студия массажа и заботы о себе</p>
+              <p className="eyebrow light">Салон массажа и заботы о себе</p>
               <h1 className="mt-3 font-serif text-4xl leading-[0.95] sm:text-6xl lg:text-7xl">
                 Тишина, в которой
                 <br /> возвращается <em className="text-[#c5aa82]">радость</em>
@@ -154,7 +154,7 @@ export default function Home() {
                   className="text-link light-link cursor-pointer bg-transparent"
                   onClick={() => document.getElementById("about")?.scrollIntoView({ behavior: "smooth" })}
                 >
-                  О студии
+                  О салоне
                 </button>
               </div>
             </div>
@@ -225,7 +225,7 @@ export default function Home() {
             className="button button-dark"
             style={{ display: "inline-flex", alignItems: "center", gap: "12px", textDecoration: "none" }}
           >
-            Весь прайс-лист студии (16 услуг)
+            Весь прайс-лист салона
           </Link>
         </div>
       </section>
@@ -283,7 +283,7 @@ export default function Home() {
         <p className="result-quote">
           «После сеанса я впервые за долгое время почувствовала, что никуда не тороплюсь. И это
           ощущение осталось со мной».
-          <span>— Гость студии «Радость»</span>
+          <span>— Гость салона «Радость»</span>
         </p>
       </section>
 

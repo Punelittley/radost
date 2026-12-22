@@ -32,7 +32,7 @@ export default function ServicesPage() {
     ? servicesData.filter((s) => s.category === "bubnovsky")
     : servicesData;
 
-  const pageSubtitle = (categoryParam && categoryTitles[categoryParam]) || "Прайс-лист студии «Радость»";
+  const pageSubtitle = (categoryParam && categoryTitles[categoryParam]) || "Прайс-лист салона «Радость»";
 
   return (
     <PageShell>

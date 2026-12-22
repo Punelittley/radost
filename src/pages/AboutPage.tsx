@@ -14,7 +14,7 @@ export default function AboutPage() {
   return (
     <PageShell>
       <section className="page-title">
-        <p>О студии</p>
+        <p>О салоне</p>
         <h1>
           Пространство, где
           <br />
@@ -25,7 +25,7 @@ export default function AboutPage() {
         <div className="about-story-image">
           <img
             src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=1400&q=85"
-            alt="Тёплая атмосфера студии"
+            alt="Тёплая атмосфера салона"
           />
         </div>
         <div className="about-story-copy">

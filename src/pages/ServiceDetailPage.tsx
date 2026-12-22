@@ -21,7 +21,7 @@ export default function ServiceDetailPage() {
             ← Все услуги и прайс
           </Link>
           <p className="mt-8 text-xs uppercase tracking-widest text-[#725e40]">
-            {service.categoryName} · Студия «Радость»
+            {service.categoryName} · Салон «Радость»
           </p>
           <h1 className="mt-4 font-serif text-5xl leading-[1.05] text-[#2c2721] sm:text-6xl lg:text-7xl">
             {service.title}
@@ -104,7 +104,7 @@ export default function ServiceDetailPage() {
       {/* Другие услуги */}
       <section className="bg-[#ded2bf] px-6 py-20 sm:px-12 lg:px-[7vw]">
         <h2 className="mb-9 font-serif text-4xl sm:text-5xl">
-          Другие услуги <em>студии «Радость»</em>
+          Другие услуги <em>салона «Радость»</em>
         </h2>
         <div className="grid gap-5 md:grid-cols-3">
           {servicesData

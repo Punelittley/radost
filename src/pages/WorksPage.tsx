@@ -26,7 +26,7 @@ export default function WorksPage() {
             </h2>
 
             <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-[#5c5345] sm:text-lg">
-              Каждая деталь в студии «Радость» подобрана для вашего глубокого расслабления: мягкий тёплый свет, природные материалы, умиротворяющая тишина и заботливые руки мастеров.
+              Каждая деталь в салоне «Радость» подобрана для вашего глубокого расслабления: мягкий тёплый свет, природные материалы, умиротворяющая тишина и заботливые руки мастеров.
             </p>
 
             <div className="mt-10 grid gap-6 text-left sm:grid-cols-3">
@@ -64,7 +64,7 @@ export default function WorksPage() {
 
       <section className="works-quote full-section">
         <p>«Мы не меняем вас. Мы помогаем телу вспомнить состояние, в котором ему хорошо».</p>
-        <span>Команда студии «Радость»</span>
+        <span>Команда салона «Радость»</span>
       </section>
     </PageShell>
   );
