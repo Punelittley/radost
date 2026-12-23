@@ -48,18 +48,29 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
 
   return (
     <>
-      <div className="sticky top-0 z-40 border-b border-white/10 bg-[#24201a]/90 backdrop-blur-md">
-      <header className="mx-auto flex min-h-20 w-full items-center justify-between px-5 text-white sm:px-10 lg:min-h-24 lg:px-[5vw]">
-        {/* Логотип */}
+      <div className="sticky top-0 z-40 border-b border-[#e5ddd0] bg-white/95 backdrop-blur-md">
+      <header className="mx-auto flex min-h-20 w-full items-center justify-between px-5 text-[#29251f] sm:px-10 lg:min-h-24 lg:px-[5vw]">
+        {/* Логотип (золотой) */}
         <Link
           to="/"
-          className="shrink-0 rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+          className="shrink-0 rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9b7433]"
           aria-label="Радость — главная"
         >
-          <img
-            src={logoImage}
-            alt="Радость"
-            className="h-16 w-20 object-contain brightness-0 invert sm:h-20 sm:w-24 lg:w-28"
+          <span
+            role="img"
+            aria-label="Радость"
+            className="block h-16 w-20 sm:h-20 sm:w-24 lg:w-28"
+            style={{
+              background: "linear-gradient(135deg, #c8a258 0%, #9b7433 100%)",
+              maskImage: `url(${logoImage})`,
+              WebkitMaskImage: `url(${logoImage})`,
+              maskSize: "contain",
+              WebkitMaskSize: "contain",
+              maskRepeat: "no-repeat",
+              WebkitMaskRepeat: "no-repeat",
+              maskPosition: "center",
+              WebkitMaskPosition: "center",
+            }}
           />
         </Link>
 
@@ -74,10 +85,10 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
               key={path}
               to={path}
               className={({ isActive }) =>
-                `border-b-2 py-1 text-base transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white ${
+                `border-b-2 py-1 text-base transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9b7433] ${
                   isActive
-                    ? "border-white text-[#f3dfc0] font-medium"
-                    : "border-transparent text-white/90 hover:border-white/60 hover:text-white"
+                    ? "border-[#9b7433] text-[#29251f] font-medium"
+                    : "border-transparent text-[#29251f]/80 hover:border-[#9b7433]/60 hover:text-[#29251f]"
                 }`
               }
             >
@@ -92,7 +103,7 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
             href="https://lk.amango.ru"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-10 items-center justify-center rounded-full bg-[#f4ece1] px-4 py-2 text-xs font-semibold text-[#29251f] shadow-sm transition-all hover:bg-white hover:scale-[1.02] sm:min-h-11 sm:px-5 sm:text-sm"
+            className="inline-flex min-h-10 items-center justify-center rounded-full bg-[#29251f] px-4 py-2 text-xs font-semibold text-white shadow-sm transition-all hover:bg-[#433c32] hover:scale-[1.02] sm:min-h-11 sm:px-5 sm:text-sm"
           >
             Онлайн-запись
           </a>
@@ -104,12 +115,12 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
             aria-expanded={open}
             aria-controls="mobile-navigation"
             aria-label={open ? "Закрыть меню" : "Открыть меню"}
-            className="inline-flex min-h-10 shrink-0 items-center gap-2 rounded-full border border-white/40 bg-white/10 px-3.5 py-2 text-xs text-white transition-colors hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:min-h-11 sm:px-4 sm:text-sm lg:hidden"
+            className="inline-flex min-h-10 shrink-0 items-center gap-2 rounded-full border border-[#29251f]/25 bg-[#f7f2e9] px-3.5 py-2 text-xs text-[#29251f] transition-colors hover:bg-[#ede4d6] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9b7433] sm:min-h-11 sm:px-4 sm:text-sm lg:hidden"
           >
             <span>Меню</span>
             <span className="relative flex h-3.5 w-3.5 flex-col justify-center gap-1" aria-hidden="true">
-              <span className="block h-0.5 w-3.5 bg-white" />
-              <span className="block h-0.5 w-3.5 bg-white" />
+              <span className="block h-0.5 w-3.5 bg-[#29251f]" />
+              <span className="block h-0.5 w-3.5 bg-[#29251f]" />
             </span>
           </button>
         </div>

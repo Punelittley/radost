@@ -15,6 +15,19 @@ import ContactsBlock from "../components/ContactsBlock";
 
 const coursesItems: CarouselCardItem[] = [
   {
+    id: "course-massage",
+    title: "Массажное дело",
+    category: "Обучение",
+    price: "75 000 ₽",
+    image: courseMassageImg,
+    features: [
+      "15 занятий по 3 часа",
+      "Основы анатомии, мышечной системы и техник массажа",
+      "Практика на моделях под руководством преподавателя",
+    ],
+    ctaLabel: "Узнать о курсе",
+  },
+  {
     id: "course-classic",
     title: "Классический массаж",
     category: "Обучение",
@@ -37,19 +50,6 @@ const coursesItems: CarouselCardItem[] = [
       "6 занятий по 3 часа",
       "Изучение схемы массажных линий и анатомии лица",
       "Индивидуальная отработка техники с постановкой рук",
-    ],
-    ctaLabel: "Узнать о курсе",
-  },
-  {
-    id: "course-massage",
-    title: "Массажное дело",
-    category: "Обучение",
-    price: "75 000 ₽",
-    image: courseMassageImg,
-    features: [
-      "15 занятий по 3 часа",
-      "Основы анатомии, мышечной системы и техник массажа",
-      "Практика на моделях под руководством преподавателя",
     ],
     ctaLabel: "Узнать о курсе",
   },
@@ -134,14 +134,6 @@ export default function Home() {
                 Бережные массажные практики для лёгкости в теле, спокойствия внутри и вашего красивого самочувствия.
               </p>
               <div className="hero-actions mt-6 sm:mt-8">
-                <a
-                  className="button button-light"
-                  href="https://lk.amango.ru"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Онлайн-запись
-                </a>
                 <button
                   type="button"
                   className="text-link light-link cursor-pointer bg-transparent"
