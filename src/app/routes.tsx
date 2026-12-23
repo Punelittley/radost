@@ -7,12 +7,14 @@ import OffersPage from "../pages/OffersPage";
 import ContactsPage from "../pages/ContactsPage";
 import NotFoundPage from "../pages/NotFoundPage";
 import ServiceDetailPage from "../pages/ServiceDetailPage";
+import OilsPage from "../pages/OilsPage";
 
 export const router = createHashRouter([
   { path: "/", Component: Home },
   { path: "/about", Component: AboutPage },
   { path: "/services", Component: ServicesPage },
   { path: "/services/:slug", Component: ServiceDetailPage },
+  { path: "/oils", Component: OilsPage },
   { path: "/works", Component: WorksPage },
   { path: "/offers", Component: OffersPage },
   { path: "/contacts", Component: ContactsPage },
