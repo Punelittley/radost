@@ -10,6 +10,7 @@ import productOilsImg from "../assets/product-oils.jpg";
 import productCupsImg from "../assets/product-cups.jpg";
 import productGuashaImg from "../assets/product-guasha.jpg";
 import productCoconutImg from "../assets/product-coconut-oil.jpg";
+import productMagneticCupsImg from "../assets/product-magnetic-cups.jpg";
 import SiteHeader from "../components/SiteHeader";
 import ServicesCarousel from "../components/ServicesCarousel";
 import CardCarousel, { type CarouselCardItem } from "../components/CardCarousel";
@@ -123,6 +124,22 @@ const productsItems: CarouselCardItem[] = [
       "Банки с усиленной стенкой и широкой областью применения",
       "Наборы по 6, 10 и 20 шт (диаметр 60 мм)",
       "Полный комплект: 12 банок разных размеров + насос",
+    ],
+    ctaLabel: "Узнать наличие",
+    link: "/oils?category=cups",
+    linkLabel: "Прайс",
+  },
+  {
+    id: "product-magnetic-cups",
+    title: "Магнитные банки (12 шт)",
+    category: "Полный комплект",
+    price: "2 650 ₽",
+    image: productMagneticCupsImg,
+    imageAspect: "square",
+    features: [
+      "Полный комплект: 12 магнитных акупунктурных банок",
+      "Удобный чехол на молнии, крем и инструкция в наборе",
+      "Для точечного и оздоровительного вакуумного массажа",
     ],
     ctaLabel: "Узнать наличие",
     link: "/oils?category=cups",
