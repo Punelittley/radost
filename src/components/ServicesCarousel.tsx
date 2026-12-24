@@ -9,6 +9,8 @@ const carouselItems: CarouselCardItem[] = [
     title: "Массажные практики",
     category: "Тело и восстановление",
     image: massageImg,
+    imageAspect: "portrait",
+    imagePosition: "top",
     features: [
       "Снятие мышечных зажимов, спазмов и усталости",
       "Индивидуальный подбор техник и интенсивности",
@@ -23,6 +25,8 @@ const carouselItems: CarouselCardItem[] = [
     title: "Ногтевой сервис",
     category: "Эстетика и уход",
     image: manicureImg,
+    imageAspect: "portrait",
+    imagePosition: "center",
     features: [
       "Бережная аппаратная и комбинированная обработка",
       "Стойкое покрытие гель-лаком и укрепление",
@@ -37,6 +41,8 @@ const carouselItems: CarouselCardItem[] = [
     title: "Кинезиотерапия",
     category: "Здоровая спина и суставы",
     image: kinesioImg,
+    imageAspect: "portrait",
+    imagePosition: "bottom",
     features: [
       "Занятия на специализированном тренажёре",
       "Персональная работа с сертифицированным инструктором",

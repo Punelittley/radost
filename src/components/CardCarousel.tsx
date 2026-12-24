@@ -13,7 +13,8 @@ export interface CarouselCardItem {
   linkLabel?: string;
   ctaLabel?: string;
   ctaHref?: string;
-  imageAspect?: "4/3" | "square";
+  imageAspect?: "4/3" | "square" | "portrait" | "full";
+  imagePosition?: "center" | "top" | "bottom";
 }
 
 interface CardCarouselProps {
@@ -103,7 +104,19 @@ export default function CardCarousel({ items }: CardCarouselProps) {
                     src={item.image}
                     alt={item.title}
                     className={`w-full transition-transform duration-500 hover:scale-[1.02] ${
-                      item.imageAspect === "square" ? "aspect-square object-cover" : "aspect-[4/3] object-cover"
+                      item.imageAspect === "full"
+                        ? "h-auto object-contain"
+                        : item.imageAspect === "portrait"
+                          ? "aspect-[4/5] object-cover"
+                          : item.imageAspect === "square"
+                            ? "aspect-square object-cover"
+                            : "aspect-[4/3] object-cover"
+                    } ${
+                      item.imagePosition === "bottom"
+                        ? "object-bottom"
+                        : item.imagePosition === "top"
+                          ? "object-top"
+                          : "object-center"
                     }`}
                     loading="lazy"
                   />

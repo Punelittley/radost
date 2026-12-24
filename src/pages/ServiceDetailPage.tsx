@@ -66,7 +66,9 @@ export default function ServiceDetailPage() {
             key={service.slug}
             src={service.image}
             alt={service.title}
-            className="h-[440px] w-full rounded-t-[140px] rounded-b-2xl object-cover shadow-[0_20px_50px_rgba(46,41,35,0.15)] lg:h-[620px]"
+            className={`h-[440px] w-full rounded-t-[140px] rounded-b-2xl object-cover shadow-[0_20px_50px_rgba(46,41,35,0.15)] lg:h-[620px] ${
+              service.category === "bubnovsky" ? "object-bottom" : "object-center"
+            }`}
           />
         </div>
       </section>

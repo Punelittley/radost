@@ -66,7 +66,11 @@ export default function ServicesPage() {
                 <EditorialImage
                   src={service.image}
                   alt={service.title}
-                  className="aspect-[16/10] w-full object-cover"
+                  className={
+                    service.category === "bubnovsky"
+                      ? "aspect-[4/5] w-full object-cover object-bottom"
+                      : "aspect-[16/10] w-full object-cover"
+                  }
                 />
                 <span className="absolute top-4 left-4 rounded-full bg-[#fbf8f2]/90 px-3 py-1 text-xs font-medium text-[#594a35] backdrop-blur-sm">
                   {service.categoryName}
