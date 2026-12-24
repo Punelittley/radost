@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router";
 import logoImage from "../assets/radost-logo.png";
+import SiteSearch from "./SiteSearch";
 
 const links = [
   ["/about", "О нас"],
@@ -12,12 +13,14 @@ const links = [
 
 export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
   const [open, setOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
   const toggle = useRef<HTMLButtonElement>(null);
   const location = useLocation();
 
   // Закрывать меню при смене страницы
   useEffect(() => {
     setOpen(false);
+    setSearchOpen(false);
     window.scrollTo(0, 0);
   }, [location.pathname]);
 
@@ -97,13 +100,35 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
           ))}
         </nav>
 
-        {/* Правый блок: Онлайн-запись и Меню */}
-        <div className="flex items-center gap-2.5 sm:gap-3">
+        {/* Правый блок: Поиск, Онлайн-запись и Меню */}
+        <div className="flex items-center gap-1.5 sm:gap-3">
+          <button
+            type="button"
+            onClick={() => setSearchOpen(true)}
+            aria-label="Поиск по сайту"
+            className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#29251f]/20 bg-[#f7f2e9] text-[#29251f] transition-colors hover:bg-[#ede4d6] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9b7433] sm:h-11 sm:w-auto sm:gap-2 sm:px-4"
+          >
+            <svg
+              className="h-4 w-4 shrink-0"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="7" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <span className="hidden text-sm sm:inline">Поиск</span>
+          </button>
+
           <a
             href="https://lk.amango.ru"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-10 items-center justify-center rounded-full bg-[#29251f] px-4 py-2 text-xs font-semibold text-white shadow-sm transition-all hover:bg-[#433c32] hover:scale-[1.02] sm:min-h-11 sm:px-5 sm:text-sm"
+            className="inline-flex min-h-10 items-center justify-center whitespace-nowrap rounded-full bg-[#29251f] px-3.5 py-2 text-xs font-semibold text-white shadow-sm transition-all hover:bg-[#433c32] hover:scale-[1.02] sm:min-h-11 sm:px-5 sm:text-sm"
           >
             Онлайн-запись
           </a>
@@ -115,7 +140,7 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
             aria-expanded={open}
             aria-controls="mobile-navigation"
             aria-label={open ? "Закрыть меню" : "Открыть меню"}
-            className="inline-flex min-h-10 shrink-0 items-center gap-2 rounded-full border border-[#29251f]/25 bg-[#f7f2e9] px-3.5 py-2 text-xs text-[#29251f] transition-colors hover:bg-[#ede4d6] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9b7433] sm:min-h-11 sm:px-4 sm:text-sm lg:hidden"
+            className="inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-full border border-[#29251f]/25 bg-[#f7f2e9] px-3 py-2 text-xs text-[#29251f] transition-colors hover:bg-[#ede4d6] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9b7433] sm:min-h-11 sm:gap-2 sm:px-4 sm:text-sm lg:hidden"
           >
             <span>Меню</span>
             <span className="relative flex h-3.5 w-3.5 flex-col justify-center gap-1" aria-hidden="true">
@@ -217,6 +242,8 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
           </div>
         </div>
       )}
+
+      <SiteSearch open={searchOpen} onClose={() => setSearchOpen(false)} />
     </>
   );
 }

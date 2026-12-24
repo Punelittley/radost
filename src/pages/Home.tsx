@@ -118,17 +118,17 @@ export default function Home() {
 
       <section className="relative overflow-hidden bg-[#24201a] text-white" id="home">
         {/* Фото на фоне текста в естественных пропорциях, без растягивания на весь экран */}
-        <div className="relative mx-auto max-w-3xl">
+        <div className="relative mx-auto flex min-h-[540px] max-w-3xl flex-col sm:min-h-[600px]">
           <img
             src={heroImage}
             alt="Мастер салона массажа «Радость»"
-            className="block h-auto min-h-[500px] w-full object-cover object-center sm:min-h-[560px]"
+            className="absolute inset-0 h-full w-full object-cover object-center"
           />
           <div
             className="pointer-events-none absolute inset-0"
             style={{
               background:
-                "linear-gradient(180deg, rgba(36,32,26,0.52) 0%, rgba(36,32,26,0.34) 45%, rgba(36,32,26,0.82) 100%)",
+                "linear-gradient(180deg, rgba(36,32,26,0.52) 0%, rgba(36,32,26,0.34) 45%, rgba(36,32,26,0.86) 100%)",
             }}
           />
           <div
@@ -140,7 +140,7 @@ export default function Home() {
             style={{ background: "linear-gradient(270deg, #24201a 0%, transparent 100%)" }}
           />
 
-          <div className="absolute inset-0 flex flex-col justify-between px-5 py-8 sm:px-10 sm:py-12">
+          <div className="relative z-10 flex flex-1 flex-col justify-between px-5 pt-7 pb-10 sm:px-10 sm:pt-12 sm:pb-12">
             <div className="my-auto">
               <p className="eyebrow light">Салон массажа и заботы о себе</p>
               <h1 className="mt-3 font-serif text-4xl leading-[0.95] sm:text-6xl lg:text-7xl">
@@ -150,7 +150,7 @@ export default function Home() {
               <p className="mt-4 max-w-lg text-sm leading-relaxed text-white/90 sm:mt-6 sm:text-lg">
                 Бережные массажные практики для лёгкости в теле, спокойствия внутри и вашего красивого самочувствия.
               </p>
-              <div className="hero-actions mt-6 sm:mt-8">
+              <div className="hero-actions mt-5 sm:mt-8">
                 <button
                   type="button"
                   className="text-link light-link cursor-pointer bg-transparent"
@@ -168,7 +168,7 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="flex flex-wrap items-center justify-between gap-3 pt-4 text-[11px] uppercase tracking-[0.14em] text-white/75 sm:gap-6 sm:text-xs">
+            <div className="mt-6 flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border-t border-white/15 pt-4 text-[11px] font-medium uppercase tracking-[0.14em] text-white/90 sm:text-xs">
               <span>г. Пермь, ул. Екатерининская, 165</span>
               <span>Пн–Пт 9:00–21:00 · Сб 9:00–15:00</span>
             </div>
