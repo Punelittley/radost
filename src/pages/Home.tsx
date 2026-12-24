@@ -8,6 +8,7 @@ import classic60Img from "../assets/classic-60-massage.jpg";
 import honeyFaceImg from "../assets/honey-face-massage.jpg";
 import productOilsImg from "../assets/product-oils.jpg";
 import productCupsImg from "../assets/product-cups.jpg";
+import productGuashaImg from "../assets/product-guasha.jpg";
 import SiteHeader from "../components/SiteHeader";
 import ServicesCarousel from "../components/ServicesCarousel";
 import CardCarousel, { type CarouselCardItem } from "../components/CardCarousel";
@@ -124,6 +125,22 @@ const productsItems: CarouselCardItem[] = [
     ],
     ctaLabel: "Узнать наличие",
     link: "/oils?category=cups",
+    linkLabel: "Прайс",
+  },
+  {
+    id: "product-guasha",
+    title: "Гуаша из можжевельника",
+    category: "Для массажа и ухода",
+    price: "700 ₽",
+    image: productGuashaImg,
+    imageAspect: "portrait",
+    features: [
+      "Натуральная древесина можжевельника с тёплой текстурой",
+      "Для бережного массажа лица, шеи и тела",
+      "Удобная анатомическая форма для домашнего ухода",
+    ],
+    ctaLabel: "Узнать наличие",
+    link: "/oils?category=guasha",
     linkLabel: "Прайс",
   },
 ];

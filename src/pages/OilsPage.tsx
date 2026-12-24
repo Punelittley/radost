@@ -4,8 +4,9 @@ import { oilsItems } from "../data/oils";
 import productCupsImg from "../assets/product-cups.jpg";
 import productPumpImg from "../assets/product-pump.jpg";
 import productPumpSmallImg from "../assets/product-pump-small.jpg";
+import productGuashaImg from "../assets/product-guasha.jpg";
 
-type ProductCategory = "all" | "oils" | "cups";
+type ProductCategory = "all" | "oils" | "cups" | "guasha";
 
 const cupsPriceList = [
   {
@@ -34,13 +35,16 @@ const tabs: { id: ProductCategory; label: string }[] = [
   { id: "all", label: "Все товары" },
   { id: "oils", label: "Эфирные масла" },
   { id: "cups", label: "Вакуумные банки" },
+  { id: "guasha", label: "Гуаша" },
 ];
 
 export default function OilsPage() {
   const [searchParams, setSearchParams] = useSearchParams();
   const rawCategory = searchParams.get("category");
   const activeCategory: ProductCategory =
-    rawCategory === "oils" || rawCategory === "cups" ? rawCategory : "all";
+    rawCategory === "oils" || rawCategory === "cups" || rawCategory === "guasha"
+      ? rawCategory
+      : "all";
 
   const handleSelectCategory = (id: ProductCategory) => {
     if (id === "all") {
@@ -51,6 +55,7 @@ export default function OilsPage() {
   };
 
   const showCups = activeCategory === "all" || activeCategory === "cups";
+  const showGuasha = activeCategory === "all" || activeCategory === "guasha";
   const showOils = activeCategory === "all" || activeCategory === "oils";
 
   return (
@@ -237,6 +242,75 @@ export default function OilsPage() {
                 </div>
               </article>
             </div>
+          </section>
+        )}
+
+        {showGuasha && (
+          <section id="guasha" className={showOils ? "mb-16" : ""} aria-label="Гуаша из можжевельника">
+            <div className="mb-6 flex flex-wrap items-baseline justify-between gap-2">
+              <h2 className="font-serif text-3xl text-[#29251f] sm:text-4xl">
+                Гуаша из можжевельника
+              </h2>
+              <span className="text-base font-semibold text-[#66543b] sm:text-lg">
+                700 ₽
+              </span>
+            </div>
+
+            <article className="grid overflow-hidden rounded-[24px] border border-[#cec1ad] bg-[#fbf8f2] text-[#2e2922] shadow-[0_4px_20px_rgba(46,41,35,0.06)] lg:grid-cols-12">
+              <div className="p-4 sm:p-6 lg:col-span-5">
+                <div className="overflow-hidden rounded-[18px] bg-[#e5dccf]">
+                  <img
+                    src={productGuashaImg}
+                    alt="Гуаша из можжевельника"
+                    className="aspect-[4/5] w-full object-cover"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+
+              <div className="flex flex-col justify-between p-6 pt-2 lg:col-span-7 lg:p-8">
+                <div>
+                  <div className="flex flex-wrap items-baseline justify-between gap-3">
+                    <h3 className="font-serif text-2xl text-[#29251f] sm:text-3xl">
+                      Скребок Гуаша из натурального можжевельника
+                    </h3>
+                    <strong className="shrink-0 text-xl font-semibold text-[#29251f]">
+                      700 ₽
+                    </strong>
+                  </div>
+
+                  <p className="mt-4 text-sm leading-relaxed text-[#5c5345] sm:text-base">
+                    Натуральный деревянный скребок Гуаша из можжевельника для мягкого лимфодренажного и расслабляющего массажа лица, шеи и тела.
+                  </p>
+
+                  <ul className="mt-4 space-y-2 text-sm text-[#5c5345]">
+                    <li className="flex items-start gap-2.5">
+                      <span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#8f795c]" />
+                      <span>Натуральная древесина можжевельника с гладкой полировкой</span>
+                    </li>
+                    <li className="flex items-start gap-2.5">
+                      <span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#8f795c]" />
+                      <span>Эргономичная форма повторяет контуры лица и тела</span>
+                    </li>
+                    <li className="flex items-start gap-2.5">
+                      <span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#8f795c]" />
+                      <span>Подходит для регулярного домашнего ухода с маслами</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div className="mt-6">
+                  <a
+                    href="https://lk.amango.ru"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex min-h-12 w-full items-center justify-center rounded-full bg-[#29251f] px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#433c32]"
+                  >
+                    Узнать наличие
+                  </a>
+                </div>
+              </div>
+            </article>
           </section>
         )}
 
