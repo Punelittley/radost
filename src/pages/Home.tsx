@@ -7,6 +7,7 @@ import courseFaceImg from "../assets/course-face.jpg";
 import classic60Img from "../assets/classic-60-massage.jpg";
 import honeyFaceImg from "../assets/honey-face-massage.jpg";
 import productOilsImg from "../assets/product-oils.jpg";
+import productCupsImg from "../assets/product-cups.jpg";
 import SiteHeader from "../components/SiteHeader";
 import ServicesCarousel from "../components/ServicesCarousel";
 import CardCarousel, { type CarouselCardItem } from "../components/CardCarousel";
@@ -106,7 +107,23 @@ const productsItems: CarouselCardItem[] = [
       "Поможем подобрать аромат и состав под ваш запрос",
     ],
     ctaLabel: "Узнать наличие",
-    link: "/oils",
+    link: "/oils?category=oils",
+    linkLabel: "Прайс",
+  },
+  {
+    id: "product-cups",
+    title: "Вакуумные банки",
+    category: "Для массажа и дома",
+    price: "600 – 2 000 ₽",
+    image: productCupsImg,
+    imageAspect: "square",
+    features: [
+      "Банки с усиленной стенкой и широкой областью применения",
+      "Наборы по 6, 10 и 20 шт (диаметр 60 мм)",
+      "Полный комплект: 12 банок разных размеров + насос",
+    ],
+    ctaLabel: "Узнать наличие",
+    link: "/oils?category=cups",
     linkLabel: "Прайс",
   },
 ];
