@@ -2,6 +2,7 @@ import { Link, useSearchParams } from "react-router";
 import PageShell from "../components/PageShell";
 import { oilsItems } from "../data/oils";
 import productCupsImg from "../assets/product-cups.jpg";
+import productPumpImg from "../assets/product-pump.jpg";
 
 type ProductCategory = "all" | "oils" | "cups";
 
@@ -137,6 +138,62 @@ export default function OilsPage() {
                       </div>
                     ))}
                   </div>
+                </div>
+
+                <div className="mt-6">
+                  <a
+                    href="https://lk.amango.ru"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex min-h-12 w-full items-center justify-center rounded-full bg-[#29251f] px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#433c32]"
+                  >
+                    Узнать наличие
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article className="mt-6 grid overflow-hidden rounded-[24px] border border-[#cec1ad] bg-[#fbf8f2] text-[#2e2922] shadow-[0_4px_20px_rgba(46,41,35,0.06)] lg:grid-cols-12">
+              <div className="p-4 sm:p-6 lg:col-span-5">
+                <div className="overflow-hidden rounded-[18px] bg-[#e5dccf]">
+                  <img
+                    src={productPumpImg}
+                    alt="Насос вакуумный для банок большой размер"
+                    className="aspect-[3/4] w-full object-cover"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+
+              <div className="flex flex-col justify-between p-6 pt-2 lg:col-span-7 lg:p-8">
+                <div>
+                  <div className="flex flex-wrap items-baseline justify-between gap-3">
+                    <h3 className="font-serif text-2xl text-[#29251f] sm:text-3xl">
+                      Насос вакуумный для банок (большой размер)
+                    </h3>
+                    <strong className="shrink-0 text-xl font-semibold text-[#29251f]">
+                      600 ₽
+                    </strong>
+                  </div>
+
+                  <p className="mt-4 text-sm leading-relaxed text-[#5c5345] sm:text-base">
+                    Насос-пистолет большого размера обеспечивает комфортный и точный уровень присасывания вакуумных банок во время процедуры.
+                  </p>
+
+                  <ul className="mt-4 space-y-2 text-sm text-[#5c5345]">
+                    <li className="flex items-start gap-2.5">
+                      <span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#8f795c]" />
+                      <span>Удобная эргономичная рукоятка</span>
+                    </li>
+                    <li className="flex items-start gap-2.5">
+                      <span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#8f795c]" />
+                      <span>Плавная регулировка силы вакуума</span>
+                    </li>
+                    <li className="flex items-start gap-2.5">
+                      <span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#8f795c]" />
+                      <span>Подходит для вакуумных массажных банок</span>
+                    </li>
+                  </ul>
                 </div>
 
                 <div className="mt-6">
