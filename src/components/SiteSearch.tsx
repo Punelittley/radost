@@ -139,6 +139,15 @@ const sectionsSearchItems: SearchResult[] = [
     keywords: "товары гуаша скребок можжевельник можжевельника дерево 700",
   },
   {
+    id: "product-coconut-oil",
+    title: "Кокосовое масло California Gold Nutrition (1,6 л)",
+    subtitle: "Organic Extra Virgin Coconut Oil, холодный отжим",
+    group: "Разделы",
+    price: "5 000 ₽",
+    to: "/oils?category=coconut",
+    keywords: "товары кокосовое масло california gold nutrition coconut oil 1.6 1,6 5000",
+  },
+  {
     id: "sec-offers",
     title: "Акции и скидки",
     subtitle: "Знакомство с мастером -10%, Приведи друга, День рождения -15%",

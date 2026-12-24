@@ -9,6 +9,7 @@ import honeyFaceImg from "../assets/honey-face-massage.jpg";
 import productOilsImg from "../assets/product-oils.jpg";
 import productCupsImg from "../assets/product-cups.jpg";
 import productGuashaImg from "../assets/product-guasha.jpg";
+import productCoconutImg from "../assets/product-coconut-oil.jpg";
 import SiteHeader from "../components/SiteHeader";
 import ServicesCarousel from "../components/ServicesCarousel";
 import CardCarousel, { type CarouselCardItem } from "../components/CardCarousel";
@@ -141,6 +142,22 @@ const productsItems: CarouselCardItem[] = [
     ],
     ctaLabel: "Узнать наличие",
     link: "/oils?category=guasha",
+    linkLabel: "Прайс",
+  },
+  {
+    id: "product-coconut-oil",
+    title: "Кокосовое масло California Gold Nutrition",
+    category: "Органическое · 1,6 л",
+    price: "5 000 ₽",
+    image: productCoconutImg,
+    imageAspect: "square",
+    features: [
+      "Organic Extra Virgin Coconut Oil, холодный отжим",
+      "Большой объём: 1,6 л (54 fl. oz.)",
+      "Без ГМО, гексана и пестицидов — для массажа и ухода",
+    ],
+    ctaLabel: "Узнать наличие",
+    link: "/oils?category=coconut",
     linkLabel: "Прайс",
   },
 ];
